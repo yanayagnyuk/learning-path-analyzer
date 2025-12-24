@@ -1,0 +1,2162 @@
+timestamp,student_id,event_type,course_module,grade,duration_minutes
+2025-11-24 08:19:00,ST039,quiz_attempt,Module3: Practical Applications,67.0,29.0
+2025-11-24 08:44:00,ST010,video_watch,Module3: Practical Applications,,13.0
+2025-11-24 08:59:00,ST037,forum_post,Module1: Basics,,7.0
+2025-11-24 09:11:00,ST025,assignment_submit,Module3: Practical Applications,52.0,36.0
+2025-11-24 09:21:00,ST010,video_watch,Introduction,,18.0
+2025-11-24 09:25:00,ST013,forum_post,Module3: Practical Applications,,5.0
+2025-11-24 09:33:00,ST010,download,Introduction,,
+2025-11-24 09:34:00,ST010,reading,Module3: Practical Applications,,13.0
+2025-11-24 09:50:00,ST007,forum_post,Module1: Basics,,7.0
+2025-11-24 10:00:00,ST010,video_watch,Module1: Basics,,55.0
+2025-11-24 10:24:00,ST013,quiz_attempt,Module3: Practical Applications,99.0,63.0
+2025-11-24 10:35:00,ST037,login,Module4: Advanced Techniques,,
+2025-11-24 10:36:00,ST037,forum_post,Module3: Practical Applications,,16.0
+2025-11-24 11:05:00,ST025,assignment_submit,Module2: Advanced Topics,47.0,80.0
+2025-11-24 11:06:00,ST010,video_watch,Module2: Advanced Topics,,33.0
+2025-11-24 11:16:00,ST013,video_watch,Module1: Basics,,64.0
+2025-11-24 11:17:00,ST019,logout,Module2: Advanced Topics,,
+2025-11-24 11:19:00,ST019,login,Discussion Forum,,
+2025-11-24 11:20:00,ST019,video_watch,Module2: Advanced Topics,,44.0
+2025-11-24 11:23:00,ST010,forum_post,Module1: Basics,,12.0
+2025-11-24 11:31:00,ST013,video_watch,Module4: Advanced Techniques,,17.0
+2025-11-24 11:44:00,ST010,login,Module1: Basics,,
+2025-11-24 12:11:00,ST049,forum_post,Final Project,,31.0
+2025-11-24 12:11:00,ST027,quiz_attempt,Module2: Advanced Topics,84.0,15.0
+2025-11-24 12:24:00,ST034,quiz_attempt,Module2: Advanced Topics,68.0,17.0
+2025-11-24 12:32:00,ST040,quiz_attempt,Module2: Advanced Topics,69.0,91.0
+2025-11-24 13:13:00,ST040,video_watch,Introduction,,120.0
+2025-11-24 13:21:00,ST012,logout,Module3: Practical Applications,,
+2025-11-24 13:24:00,ST027,quiz_attempt,Module3: Practical Applications,88.0,38.0
+2025-11-24 13:58:00,ST040,forum_post,Module1: Basics,,18.0
+2025-11-24 14:16:00,ST040,logout,Module1: Basics,,
+2025-11-24 14:25:00,ST023,video_watch,Module3: Practical Applications,,25.0
+2025-11-24 14:25:00,ST016,quiz_attempt,Module3: Practical Applications,40.0,25.0
+2025-11-24 14:36:00,ST023,logout,Final Project,,
+2025-11-24 14:58:00,ST024,video_watch,Module3: Practical Applications,,13.0
+2025-11-24 14:58:00,ST045,video_watch,Introduction,,22.0
+2025-11-24 15:22:00,ST040,quiz_attempt,Module2: Advanced Topics,72.0,41.0
+2025-11-24 16:04:00,ST027,video_watch,Module2: Advanced Topics,,11.0
+2025-11-24 16:12:00,ST033,video_watch,Module2: Advanced Topics,,52.0
+2025-11-24 16:22:00,ST012,quiz_attempt,Module3: Practical Applications,99.0,56.0
+2025-11-24 16:46:00,ST045,logout,Module1: Basics,,
+2025-11-24 17:01:00,ST041,video_watch,Module1: Basics,,20.0
+2025-11-24 17:08:00,ST041,login,Module3: Practical Applications,,
+2025-11-24 17:10:00,ST036,video_watch,Module3: Practical Applications,,11.0
+2025-11-24 17:32:00,ST043,download,Module2: Advanced Topics,,
+2025-11-24 17:33:00,ST043,forum_post,Module2: Advanced Topics,,7.0
+2025-11-24 17:37:00,ST008,reading,Module3: Practical Applications,,16.0
+2025-11-24 18:00:00,ST044,assignment_submit,Module3: Practical Applications,40.0,18.0
+2025-11-24 18:00:00,ST044,assignment_submit,Module2: Advanced Topics,64.0,22.0
+2025-11-24 18:00:00,ST036,video_watch,Module1: Basics,,20.0
+2025-11-24 19:15:00,ST014,forum_post,Introduction,,10.0
+2025-11-24 19:19:00,ST014,assignment_submit,Module2: Advanced Topics,100.0,86.0
+2025-11-24 19:25:00,ST017,video_watch,Module1: Basics,,6.0
+2025-11-24 19:29:00,ST021,logout,Module4: Advanced Techniques,,
+2025-11-24 19:37:00,ST017,login,Module2: Advanced Topics,,
+2025-11-24 20:12:00,ST014,assignment_submit,Module2: Advanced Topics,84.0,28.0
+2025-11-24 20:24:00,ST043,video_watch,Module1: Basics,,48.0
+2025-11-24 20:41:00,ST036,assignment_submit,Final Project,41.0,33.0
+2025-11-24 21:03:00,ST043,login,Module4: Advanced Techniques,,
+2025-11-24 21:08:00,ST021,login,Module4: Advanced Techniques,,
+2025-11-24 21:16:00,ST014,reading,Discussion Forum,,16.0
+2025-11-24 21:24:00,ST017,login,Module3: Practical Applications,,
+2025-11-24 21:47:00,ST036,login,Module3: Practical Applications,,
+2025-11-24 21:48:00,ST008,logout,Module2: Advanced Topics,,
+2025-11-25 08:51:00,ST029,assignment_submit,Introduction,100.0,70.0
+2025-11-25 09:07:00,ST037,video_watch,Module2: Advanced Topics,,19.0
+2025-11-25 09:45:00,ST020,forum_post,Final Project,,19.0
+2025-11-25 09:47:00,ST035,video_watch,Module2: Advanced Topics,,10.0
+2025-11-25 10:06:00,ST020,video_watch,Module2: Advanced Topics,,8.0
+2025-11-25 10:52:00,ST029,quiz_attempt,Module2: Advanced Topics,100.0,56.0
+2025-11-25 10:56:00,ST020,login,Module2: Advanced Topics,,
+2025-11-25 11:21:00,ST029,quiz_attempt,Module2: Advanced Topics,98.0,23.0
+2025-11-25 12:06:00,ST015,video_watch,Module2: Advanced Topics,,59.0
+2025-11-25 12:09:00,ST018,download,Module3: Practical Applications,,
+2025-11-25 12:10:00,ST011,quiz_attempt,Module2: Advanced Topics,68.0,34.0
+2025-11-25 12:52:00,ST011,reading,Module4: Advanced Techniques,,5.0
+2025-11-25 12:53:00,ST015,assignment_submit,Introduction,55.0,19.0
+2025-11-25 12:56:00,ST011,login,Introduction,,
+2025-11-25 13:01:00,ST016,quiz_attempt,Module1: Basics,40.0,31.0
+2025-11-25 13:39:00,ST011,video_watch,Module2: Advanced Topics,,9.0
+2025-11-25 13:43:00,ST024,quiz_attempt,Module1: Basics,72.0,33.0
+2025-11-25 13:57:00,ST018,logout,Introduction,,
+2025-11-25 14:05:00,ST032,login,Introduction,,
+2025-11-25 14:11:00,ST018,assignment_submit,Module3: Practical Applications,97.0,33.0
+2025-11-25 14:27:00,ST018,logout,Module2: Advanced Topics,,
+2025-11-25 14:33:00,ST050,assignment_submit,Module2: Advanced Topics,74.0,29.0
+2025-11-25 14:52:00,ST032,video_watch,Module2: Advanced Topics,,19.0
+2025-11-25 14:56:00,ST011,quiz_attempt,Module3: Practical Applications,40.0,24.0
+2025-11-25 15:39:00,ST024,forum_post,Module2: Advanced Topics,,5.0
+2025-11-25 15:55:00,ST023,download,Module4: Advanced Techniques,,
+2025-11-25 16:19:00,ST034,logout,Module3: Practical Applications,,
+2025-11-25 16:22:00,ST032,quiz_attempt,Module3: Practical Applications,51.0,45.0
+2025-11-25 16:22:00,ST015,video_watch,Module3: Practical Applications,,13.0
+2025-11-25 17:16:00,ST043,video_watch,Module2: Advanced Topics,,18.0
+2025-11-25 17:28:00,ST044,login,Module3: Practical Applications,,
+2025-11-25 18:02:00,ST021,quiz_attempt,Module2: Advanced Topics,75.0,22.0
+2025-11-25 18:18:00,ST042,assignment_submit,Introduction,64.0,282.0
+2025-11-25 18:20:00,ST038,video_watch,Introduction,,15.0
+2025-11-25 18:22:00,ST036,download,Module1: Basics,,
+2025-11-25 18:39:00,ST003,quiz_attempt,Module2: Advanced Topics,46.0,39.0
+2025-11-25 19:07:00,ST017,reading,Module1: Basics,,35.0
+2025-11-25 19:27:00,ST043,forum_post,Module3: Practical Applications,,15.0
+2025-11-25 19:45:00,ST042,video_watch,Introduction,,13.0
+2025-11-25 20:21:00,ST003,quiz_attempt,Module2: Advanced Topics,40.0,45.0
+2025-11-25 20:24:00,ST042,login,Final Project,,
+2025-11-25 20:24:00,ST041,download,Introduction,,
+2025-11-25 20:25:00,ST003,video_watch,Module1: Basics,,9.0
+2025-11-25 20:44:00,ST003,login,Module2: Advanced Topics,,
+2025-11-25 20:44:00,ST003,forum_post,Module3: Practical Applications,,16.0
+2025-11-25 21:07:00,ST003,logout,Module1: Basics,,
+2025-11-25 21:16:00,ST044,forum_post,Introduction,,32.0
+2025-11-25 21:34:00,ST036,logout,Introduction,,
+2025-11-25 21:40:00,ST042,video_watch,Final Project,,136.0
+2025-11-26 08:04:00,ST010,login,Module1: Basics,,
+2025-11-26 08:08:00,ST026,video_watch,Module1: Basics,,8.0
+2025-11-26 08:09:00,ST019,quiz_attempt,Final Project,47.0,23.0
+2025-11-26 08:14:00,ST037,reading,Module1: Basics,,25.0
+2025-11-26 08:16:00,ST048,logout,Final Project,,
+2025-11-26 08:17:00,ST047,logout,Module3: Practical Applications,,
+2025-11-26 08:18:00,ST047,quiz_attempt,Module1: Basics,60.0,28.0
+2025-11-26 08:21:00,ST028,quiz_attempt,Module1: Basics,100.0,27.0
+2025-11-26 08:26:00,ST006,quiz_attempt,Module2: Advanced Topics,61.0,84.0
+2025-11-26 08:34:00,ST037,forum_post,Module3: Practical Applications,,47.0
+2025-11-26 08:36:00,ST030,login,Module4: Advanced Techniques,,
+2025-11-26 08:39:00,ST037,video_watch,Introduction,,15.0
+2025-11-26 08:39:00,ST007,download,Module4: Advanced Techniques,,
+2025-11-26 08:40:00,ST039,video_watch,Module4: Advanced Techniques,,16.0
+2025-11-26 08:40:00,ST019,logout,Final Project,,
+2025-11-26 08:45:00,ST039,assignment_submit,Module3: Practical Applications,68.0,47.0
+2025-11-26 08:53:00,ST006,video_watch,Module3: Practical Applications,,7.0
+2025-11-26 08:55:00,ST025,video_watch,Discussion Forum,,22.0
+2025-11-26 08:55:00,ST010,video_watch,Discussion Forum,,22.0
+2025-11-26 08:56:00,ST037,logout,Module3: Practical Applications,,
+2025-11-26 08:56:00,ST037,reading,Introduction,,30.0
+2025-11-26 08:58:00,ST020,quiz_attempt,Module3: Practical Applications,66.0,22.0
+2025-11-26 09:09:00,ST037,login,Introduction,,
+2025-11-26 09:36:00,ST028,quiz_attempt,Introduction,100.0,22.0
+2025-11-26 09:40:00,ST028,assignment_submit,Module3: Practical Applications,86.0,75.0
+2025-11-26 09:43:00,ST030,quiz_attempt,Module1: Basics,97.0,19.0
+2025-11-26 10:13:00,ST006,login,Module2: Advanced Topics,,
+2025-11-26 10:23:00,ST047,download,Module2: Advanced Topics,,
+2025-11-26 10:24:00,ST026,logout,Module1: Basics,,
+2025-11-26 10:32:00,ST020,video_watch,Module2: Advanced Topics,,5.0
+2025-11-26 11:03:00,ST019,video_watch,Final Project,,5.0
+2025-11-26 11:14:00,ST007,reading,Final Project,,10.0
+2025-11-26 11:19:00,ST037,video_watch,Module2: Advanced Topics,,39.0
+2025-11-26 11:25:00,ST047,reading,Module3: Practical Applications,,12.0
+2025-11-26 11:33:00,ST006,login,Introduction,,
+2025-11-26 11:36:00,ST020,video_watch,Module1: Basics,,20.0
+2025-11-26 11:45:00,ST030,forum_post,Module1: Basics,,21.0
+2025-11-26 11:51:00,ST006,assignment_submit,Module2: Advanced Topics,63.0,21.0
+2025-11-26 11:55:00,ST048,forum_post,Discussion Forum,,8.0
+2025-11-26 12:00:00,ST016,video_watch,Discussion Forum,,8.0
+2025-11-26 12:07:00,ST024,download,Module2: Advanced Topics,,
+2025-11-26 12:16:00,ST040,quiz_attempt,Module1: Basics,62.0,64.0
+2025-11-26 12:16:00,ST018,video_watch,Final Project,,15.0
+2025-11-26 12:21:00,ST040,quiz_attempt,Module2: Advanced Topics,59.0,66.0
+2025-11-26 12:24:00,ST034,quiz_attempt,Module2: Advanced Topics,79.0,52.0
+2025-11-26 12:28:00,ST012,reading,Introduction,,28.0
+2025-11-26 12:48:00,ST005,assignment_submit,Module2: Advanced Topics,70.0,15.0
+2025-11-26 12:54:00,ST011,forum_post,Module2: Advanced Topics,,5.0
+2025-11-26 12:59:00,ST011,video_watch,Final Project,,26.0
+2025-11-26 13:16:00,ST011,reading,Module3: Practical Applications,,20.0
+2025-11-26 13:32:00,ST018,forum_post,Module4: Advanced Techniques,,9.0
+2025-11-26 13:34:00,ST023,download,Module1: Basics,,
+2025-11-26 13:45:00,ST016,download,Module4: Advanced Techniques,,
+2025-11-26 13:49:00,ST005,quiz_attempt,Module2: Advanced Topics,56.0,28.0
+2025-11-26 14:03:00,ST005,quiz_attempt,Module3: Practical Applications,58.0,118.0
+2025-11-26 14:05:00,ST005,reading,Final Project,,12.0
+2025-11-26 14:05:00,ST040,reading,Final Project,,16.0
+2025-11-26 14:17:00,ST016,forum_post,Module1: Basics,,18.0
+2025-11-26 14:28:00,ST032,quiz_attempt,Module2: Advanced Topics,52.0,34.0
+2025-11-26 14:49:00,ST024,reading,Module1: Basics,,45.0
+2025-11-26 16:10:00,ST005,video_watch,Module1: Basics,,25.0
+2025-11-26 16:14:00,ST005,quiz_attempt,Module3: Practical Applications,40.0,46.0
+2025-11-26 16:20:00,ST009,reading,Module1: Basics,,11.0
+2025-11-26 16:37:00,ST018,logout,Module2: Advanced Topics,,
+2025-11-26 16:52:00,ST040,download,Module4: Advanced Techniques,,
+2025-11-26 17:22:00,ST008,video_watch,Module3: Practical Applications,,14.0
+2025-11-26 17:32:00,ST003,login,Final Project,,
+2025-11-26 17:41:00,ST031,download,Module4: Advanced Techniques,,
+2025-11-26 20:30:00,ST003,quiz_attempt,Module2: Advanced Topics,48.0,68.0
+2025-11-26 20:34:00,ST017,reading,Module1: Basics,,6.0
+2025-11-26 20:43:00,ST003,assignment_submit,Module3: Practical Applications,41.0,21.0
+2025-11-26 20:43:00,ST008,forum_post,Final Project,,24.0
+2025-11-26 21:15:00,ST041,login,Introduction,,
+2025-11-26 21:20:00,ST001,logout,Module1: Basics,,
+2025-11-26 21:55:00,ST044,login,Introduction,,
+2025-11-27 08:01:00,ST047,quiz_attempt,Module4: Advanced Techniques,40.0,130.0
+2025-11-27 08:16:00,ST019,forum_post,Introduction,,11.0
+2025-11-27 08:22:00,ST047,logout,Module2: Advanced Topics,,
+2025-11-27 08:35:00,ST037,quiz_attempt,Introduction,90.0,16.0
+2025-11-27 08:43:00,ST039,reading,Module1: Basics,,61.0
+2025-11-27 08:55:00,ST007,video_watch,Discussion Forum,,20.0
+2025-11-27 08:59:00,ST047,login,Module1: Basics,,
+2025-11-27 10:01:00,ST020,assignment_submit,Module2: Advanced Topics,85.0,95.0
+2025-11-27 10:10:00,ST035,video_watch,Introduction,,15.0
+2025-11-27 10:26:00,ST035,quiz_attempt,Module2: Advanced Topics,100.0,33.0
+2025-11-27 10:44:00,ST037,login,Introduction,,
+2025-11-27 10:53:00,ST035,video_watch,Module2: Advanced Topics,,19.0
+2025-11-27 10:57:00,ST047,logout,Module2: Advanced Topics,,
+2025-11-27 11:04:00,ST029,video_watch,Module2: Advanced Topics,,11.0
+2025-11-27 11:08:00,ST028,assignment_submit,Module1: Basics,100.0,55.0
+2025-11-27 11:26:00,ST047,login,Discussion Forum,,
+2025-11-27 11:58:00,ST047,video_watch,Introduction,,33.0
+2025-11-27 12:02:00,ST005,assignment_submit,Final Project,50.0,26.0
+2025-11-27 12:15:00,ST027,login,Module1: Basics,,
+2025-11-27 12:29:00,ST004,login,Introduction,,
+2025-11-27 13:27:00,ST002,video_watch,Introduction,,18.0
+2025-11-27 13:44:00,ST018,reading,Module4: Advanced Techniques,,12.0
+2025-11-27 13:45:00,ST024,login,Module4: Advanced Techniques,,
+2025-11-27 13:47:00,ST018,assignment_submit,Module3: Practical Applications,90.0,28.0
+2025-11-27 13:53:00,ST045,quiz_attempt,Module2: Advanced Topics,82.0,71.0
+2025-11-27 14:34:00,ST024,forum_post,Module2: Advanced Topics,,10.0
+2025-11-27 14:39:00,ST050,reading,Module2: Advanced Topics,,17.0
+2025-11-27 14:42:00,ST012,video_watch,Module2: Advanced Topics,,28.0
+2025-11-27 14:58:00,ST002,video_watch,Final Project,,73.0
+2025-11-27 15:08:00,ST045,assignment_submit,Module1: Basics,100.0,206.0
+2025-11-27 15:12:00,ST032,login,Introduction,,
+2025-11-27 15:14:00,ST005,video_watch,Module2: Advanced Topics,,32.0
+2025-11-27 15:19:00,ST004,video_watch,Module1: Basics,,18.0
+2025-11-27 16:00:00,ST050,quiz_attempt,Module2: Advanced Topics,68.0,110.0
+2025-11-27 16:16:00,ST034,video_watch,Module3: Practical Applications,,5.0
+2025-11-27 16:17:00,ST018,logout,Final Project,,
+2025-11-27 16:23:00,ST027,video_watch,Module1: Basics,,14.0
+2025-11-27 16:28:00,ST045,video_watch,Module2: Advanced Topics,,5.0
+2025-11-27 16:36:00,ST040,login,Final Project,,
+2025-11-27 16:50:00,ST034,quiz_attempt,Module2: Advanced Topics,55.0,136.0
+2025-11-27 16:52:00,ST045,assignment_submit,Module4: Advanced Techniques,66.0,17.0
+2025-11-27 16:54:00,ST045,quiz_attempt,Module3: Practical Applications,70.0,36.0
+2025-11-27 16:56:00,ST040,reading,Module1: Basics,,163.0
+2025-11-27 16:57:00,ST050,video_watch,Module3: Practical Applications,,17.0
+2025-11-27 17:08:00,ST001,quiz_attempt,Module2: Advanced Topics,89.0,28.0
+2025-11-27 17:33:00,ST041,video_watch,Module2: Advanced Topics,,7.0
+2025-11-27 17:35:00,ST001,forum_post,Module3: Practical Applications,,17.0
+2025-11-27 17:46:00,ST008,logout,Introduction,,
+2025-11-27 17:47:00,ST042,login,Module1: Basics,,
+2025-11-27 17:58:00,ST017,assignment_submit,Module2: Advanced Topics,95.0,64.0
+2025-11-27 18:25:00,ST042,logout,Module4: Advanced Techniques,,
+2025-11-27 18:31:00,ST001,quiz_attempt,Module2: Advanced Topics,90.0,30.0
+2025-11-27 18:34:00,ST001,video_watch,Module3: Practical Applications,,6.0
+2025-11-27 18:37:00,ST014,assignment_submit,Module3: Practical Applications,82.0,37.0
+2025-11-27 18:40:00,ST003,login,Module2: Advanced Topics,,
+2025-11-27 18:48:00,ST041,quiz_attempt,Module1: Basics,60.0,16.0
+2025-11-27 19:00:00,ST041,logout,Final Project,,
+2025-11-27 19:16:00,ST042,assignment_submit,Module2: Advanced Topics,54.0,18.0
+2025-11-27 19:30:00,ST014,download,Module1: Basics,,
+2025-11-27 19:39:00,ST003,quiz_attempt,Module2: Advanced Topics,40.0,77.0
+2025-11-27 19:41:00,ST017,video_watch,Module1: Basics,,30.0
+2025-11-27 19:50:00,ST043,download,Module4: Advanced Techniques,,
+2025-11-27 19:54:00,ST038,login,Module3: Practical Applications,,
+2025-11-27 19:59:00,ST022,download,Module2: Advanced Topics,,
+2025-11-27 20:17:00,ST008,quiz_attempt,Module2: Advanced Topics,40.0,17.0
+2025-11-27 20:33:00,ST014,forum_post,Introduction,,22.0
+2025-11-27 20:50:00,ST014,video_watch,Module1: Basics,,11.0
+2025-11-27 21:06:00,ST008,login,Final Project,,
+2025-11-27 21:06:00,ST031,forum_post,Module3: Practical Applications,,6.0
+2025-11-27 21:13:00,ST042,video_watch,Introduction,,10.0
+2025-11-27 21:25:00,ST003,reading,Introduction,,55.0
+2025-11-28 08:03:00,ST037,video_watch,Module1: Basics,,10.0
+2025-11-28 08:07:00,ST037,login,Module1: Basics,,
+2025-11-28 08:07:00,ST048,download,Final Project,,
+2025-11-28 08:09:00,ST006,logout,Module2: Advanced Topics,,
+2025-11-28 08:13:00,ST037,forum_post,Discussion Forum,,11.0
+2025-11-28 08:26:00,ST010,login,Discussion Forum,,
+2025-11-28 08:28:00,ST019,forum_post,Discussion Forum,,7.0
+2025-11-28 08:30:00,ST006,quiz_attempt,Final Project,43.0,25.0
+2025-11-28 08:34:00,ST039,quiz_attempt,Introduction,80.0,104.0
+2025-11-28 08:44:00,ST020,login,Module1: Basics,,
+2025-11-28 08:46:00,ST020,video_watch,Module2: Advanced Topics,,62.0
+2025-11-28 08:57:00,ST030,login,Module4: Advanced Techniques,,
+2025-11-28 08:58:00,ST007,video_watch,Module4: Advanced Techniques,,71.0
+2025-11-28 08:59:00,ST006,video_watch,Module2: Advanced Topics,,21.0
+2025-11-28 09:20:00,ST006,login,Module1: Basics,,
+2025-11-28 09:29:00,ST028,video_watch,Module3: Practical Applications,,6.0
+2025-11-28 09:42:00,ST025,assignment_submit,Module4: Advanced Techniques,40.0,106.0
+2025-11-28 09:46:00,ST035,quiz_attempt,Module2: Advanced Topics,100.0,113.0
+2025-11-28 10:06:00,ST010,reading,Discussion Forum,,49.0
+2025-11-28 10:09:00,ST007,login,Module2: Advanced Topics,,
+2025-11-28 10:44:00,ST010,quiz_attempt,Module1: Basics,100.0,24.0
+2025-11-28 10:49:00,ST019,login,Module4: Advanced Techniques,,
+2025-11-28 11:02:00,ST047,video_watch,Module2: Advanced Topics,,39.0
+2025-11-28 11:03:00,ST037,login,Module1: Basics,,
+2025-11-28 11:13:00,ST010,forum_post,Module2: Advanced Topics,,11.0
+2025-11-28 11:14:00,ST047,video_watch,Module3: Practical Applications,,41.0
+2025-11-28 11:22:00,ST037,forum_post,Introduction,,11.0
+2025-11-28 11:30:00,ST006,assignment_submit,Module2: Advanced Topics,64.0,24.0
+2025-11-28 12:04:00,ST040,quiz_attempt,Module3: Practical Applications,68.0,26.0
+2025-11-28 12:10:00,ST040,video_watch,Module3: Practical Applications,,25.0
+2025-11-28 12:12:00,ST011,video_watch,Module2: Advanced Topics,,6.0
+2025-11-28 12:19:00,ST024,video_watch,Introduction,,9.0
+2025-11-28 12:19:00,ST040,reading,Final Project,,19.0
+2025-11-28 12:40:00,ST024,video_watch,Module2: Advanced Topics,,6.0
+2025-11-28 12:41:00,ST015,quiz_attempt,Module1: Basics,58.0,27.0
+2025-11-28 13:11:00,ST032,login,Module4: Advanced Techniques,,
+2025-11-28 13:39:00,ST011,video_watch,Module3: Practical Applications,,60.0
+2025-11-28 13:45:00,ST049,reading,Module3: Practical Applications,,36.0
+2025-11-28 14:19:00,ST018,assignment_submit,Module2: Advanced Topics,82.0,17.0
+2025-11-28 14:46:00,ST015,quiz_attempt,Module2: Advanced Topics,59.0,35.0
+2025-11-28 15:16:00,ST050,login,Module1: Basics,,
+2025-11-28 15:17:00,ST011,reading,Module1: Basics,,16.0
+2025-11-28 15:18:00,ST009,quiz_attempt,Final Project,50.0,19.0
+2025-11-28 15:27:00,ST011,login,Module4: Advanced Techniques,,
+2025-11-28 15:37:00,ST049,video_watch,Discussion Forum,,32.0
+2025-11-28 15:40:00,ST009,assignment_submit,Module1: Basics,65.0,15.0
+2025-11-28 15:41:00,ST040,assignment_submit,Module2: Advanced Topics,78.0,41.0
+2025-11-28 15:53:00,ST024,video_watch,Module1: Basics,,59.0
+2025-11-28 16:12:00,ST024,assignment_submit,Module3: Practical Applications,47.0,43.0
+2025-11-28 16:49:00,ST015,video_watch,Module1: Basics,,7.0
+2025-11-28 17:19:00,ST003,video_watch,Module3: Practical Applications,,44.0
+2025-11-28 17:43:00,ST021,login,Module3: Practical Applications,,
+2025-11-28 17:44:00,ST003,video_watch,Final Project,,22.0
+2025-11-28 17:59:00,ST017,quiz_attempt,Module1: Basics,99.0,35.0
+2025-11-28 18:27:00,ST003,logout,Module2: Advanced Topics,,
+2025-11-28 18:57:00,ST001,login,Introduction,,
+2025-11-28 19:02:00,ST008,download,Module2: Advanced Topics,,
+2025-11-28 19:17:00,ST041,forum_post,Module2: Advanced Topics,,10.0
+2025-11-28 19:24:00,ST001,logout,Discussion Forum,,
+2025-11-28 19:50:00,ST003,video_watch,Module3: Practical Applications,,8.0
+2025-11-28 19:58:00,ST003,forum_post,Module1: Basics,,11.0
+2025-11-28 19:59:00,ST001,video_watch,Final Project,,11.0
+2025-11-28 20:21:00,ST041,quiz_attempt,Module4: Advanced Techniques,40.0,38.0
+2025-11-28 20:28:00,ST043,quiz_attempt,Module1: Basics,43.0,115.0
+2025-11-28 20:43:00,ST036,logout,Introduction,,
+2025-11-28 20:48:00,ST008,login,Module2: Advanced Topics,,
+2025-11-28 20:55:00,ST008,download,Module2: Advanced Topics,,
+2025-11-28 21:18:00,ST036,logout,Module1: Basics,,
+2025-11-28 21:23:00,ST003,video_watch,Module4: Advanced Techniques,,11.0
+2025-11-28 21:39:00,ST003,assignment_submit,Module2: Advanced Topics,47.0,17.0
+2025-11-29 08:00:00,ST019,quiz_attempt,Module4: Advanced Techniques,48.0,67.0
+2025-11-29 08:07:00,ST037,video_watch,Module1: Basics,,15.0
+2025-11-29 08:10:00,ST020,quiz_attempt,Module4: Advanced Techniques,67.0,161.0
+2025-11-29 08:22:00,ST029,reading,Module1: Basics,,22.0
+2025-11-29 08:28:00,ST026,assignment_submit,Module2: Advanced Topics,55.0,52.0
+2025-11-29 08:28:00,ST020,forum_post,Module1: Basics,,10.0
+2025-11-29 08:43:00,ST037,video_watch,Module2: Advanced Topics,,5.0
+2025-11-29 09:00:00,ST030,reading,Introduction,,7.0
+2025-11-29 09:14:00,ST029,login,Module2: Advanced Topics,,
+2025-11-29 09:14:00,ST037,download,Module1: Basics,,
+2025-11-29 09:28:00,ST029,video_watch,Module1: Basics,,8.0
+2025-11-29 09:55:00,ST020,video_watch,Discussion Forum,,5.0
+2025-11-29 09:56:00,ST037,assignment_submit,Module3: Practical Applications,86.0,41.0
+2025-11-29 10:00:00,ST037,quiz_attempt,Final Project,84.0,17.0
+2025-11-29 10:03:00,ST006,download,Final Project,,
+2025-11-29 10:17:00,ST048,quiz_attempt,Module2: Advanced Topics,96.0,77.0
+2025-11-29 10:19:00,ST019,assignment_submit,Module4: Advanced Techniques,69.0,27.0
+2025-11-29 10:25:00,ST029,reading,Module2: Advanced Topics,,11.0
+2025-11-29 10:29:00,ST029,video_watch,Final Project,,5.0
+2025-11-29 10:37:00,ST029,quiz_attempt,Module2: Advanced Topics,92.0,100.0
+2025-11-29 10:38:00,ST029,login,Module3: Practical Applications,,
+2025-11-29 10:44:00,ST019,reading,Module2: Advanced Topics,,29.0
+2025-11-29 10:51:00,ST006,logout,Module3: Practical Applications,,
+2025-11-29 11:00:00,ST037,forum_post,Module2: Advanced Topics,,6.0
+2025-11-29 11:11:00,ST037,forum_post,Final Project,,5.0
+2025-11-29 11:17:00,ST019,video_watch,Discussion Forum,,39.0
+2025-11-29 11:25:00,ST029,reading,Module1: Basics,,29.0
+2025-11-29 11:36:00,ST029,login,Module3: Practical Applications,,
+2025-11-29 11:37:00,ST019,login,Introduction,,
+2025-11-29 11:59:00,ST039,forum_post,Discussion Forum,,5.0
+2025-11-29 12:03:00,ST011,reading,Module2: Advanced Topics,,21.0
+2025-11-29 12:03:00,ST027,quiz_attempt,Module3: Practical Applications,95.0,47.0
+2025-11-29 12:06:00,ST032,login,Final Project,,
+2025-11-29 12:19:00,ST012,reading,Final Project,,26.0
+2025-11-29 12:35:00,ST009,quiz_attempt,Module3: Practical Applications,50.0,28.0
+2025-11-29 13:15:00,ST009,video_watch,Final Project,,31.0
+2025-11-29 13:39:00,ST050,assignment_submit,Module2: Advanced Topics,72.0,64.0
+2025-11-29 14:07:00,ST012,login,Module3: Practical Applications,,
+2025-11-29 14:14:00,ST032,assignment_submit,Final Project,51.0,58.0
+2025-11-29 14:28:00,ST046,video_watch,Module1: Basics,,56.0
+2025-11-29 14:38:00,ST023,logout,Module4: Advanced Techniques,,
+2025-11-29 14:44:00,ST011,reading,Module2: Advanced Topics,,37.0
+2025-11-29 14:47:00,ST050,video_watch,Module2: Advanced Topics,,8.0
+2025-11-29 14:53:00,ST050,logout,Introduction,,
+2025-11-29 14:53:00,ST024,video_watch,Module2: Advanced Topics,,6.0
+2025-11-29 14:58:00,ST032,forum_post,Introduction,,9.0
+2025-11-29 15:07:00,ST012,login,Module1: Basics,,
+2025-11-29 15:13:00,ST027,login,Module2: Advanced Topics,,
+2025-11-29 15:20:00,ST046,video_watch,Module4: Advanced Techniques,,5.0
+2025-11-29 15:48:00,ST034,video_watch,Module3: Practical Applications,,13.0
+2025-11-29 16:04:00,ST011,forum_post,Discussion Forum,,18.0
+2025-11-29 16:15:00,ST033,download,Module1: Basics,,
+2025-11-29 16:48:00,ST040,quiz_attempt,Module2: Advanced Topics,55.0,44.0
+2025-11-29 16:55:00,ST046,quiz_attempt,Module4: Advanced Techniques,57.0,20.0
+2025-11-29 16:58:00,ST050,assignment_submit,Module3: Practical Applications,64.0,63.0
+2025-11-29 17:02:00,ST036,video_watch,Module1: Basics,,58.0
+2025-11-29 17:33:00,ST021,quiz_attempt,Introduction,96.0,238.0
+2025-11-29 17:47:00,ST044,video_watch,Module3: Practical Applications,,67.0
+2025-11-29 17:49:00,ST031,quiz_attempt,Introduction,62.0,59.0
+2025-11-29 18:20:00,ST036,reading,Final Project,,22.0
+2025-11-29 18:34:00,ST044,login,Module4: Advanced Techniques,,
+2025-11-29 18:48:00,ST021,reading,Module2: Advanced Topics,,23.0
+2025-11-29 18:54:00,ST041,video_watch,Introduction,,9.0
+2025-11-29 18:56:00,ST021,forum_post,Module2: Advanced Topics,,20.0
+2025-11-29 19:07:00,ST041,login,Introduction,,
+2025-11-29 19:14:00,ST041,reading,Introduction,,21.0
+2025-11-29 19:14:00,ST017,forum_post,Module1: Basics,,16.0
+2025-11-29 19:26:00,ST008,logout,Introduction,,
+2025-11-29 19:30:00,ST041,download,Module1: Basics,,
+2025-11-29 20:24:00,ST044,download,Module2: Advanced Topics,,
+2025-11-29 20:27:00,ST031,download,Introduction,,
+2025-11-29 21:28:00,ST036,quiz_attempt,Module1: Basics,66.0,43.0
+2025-11-29 21:36:00,ST031,assignment_submit,Final Project,51.0,78.0
+2025-11-30 08:01:00,ST048,login,Final Project,,
+2025-11-30 08:06:00,ST028,quiz_attempt,Introduction,100.0,81.0
+2025-11-30 08:12:00,ST006,login,Module1: Basics,,
+2025-11-30 08:16:00,ST019,quiz_attempt,Final Project,40.0,60.0
+2025-11-30 08:22:00,ST006,login,Module2: Advanced Topics,,
+2025-11-30 08:23:00,ST037,assignment_submit,Module2: Advanced Topics,81.0,48.0
+2025-11-30 08:26:00,ST035,login,Module3: Practical Applications,,
+2025-11-30 08:28:00,ST010,forum_post,Module3: Practical Applications,,6.0
+2025-11-30 08:30:00,ST037,forum_post,Module1: Basics,,8.0
+2025-11-30 08:36:00,ST026,video_watch,Discussion Forum,,6.0
+2025-11-30 08:39:00,ST013,video_watch,Module3: Practical Applications,,17.0
+2025-11-30 08:41:00,ST019,reading,Module4: Advanced Techniques,,5.0
+2025-11-30 08:48:00,ST010,assignment_submit,Module1: Basics,97.0,37.0
+2025-11-30 08:49:00,ST028,video_watch,Introduction,,79.0
+2025-11-30 08:54:00,ST039,assignment_submit,Module1: Basics,96.0,73.0
+2025-11-30 08:56:00,ST037,video_watch,Module1: Basics,,23.0
+2025-11-30 08:56:00,ST010,login,Module2: Advanced Topics,,
+2025-11-30 09:06:00,ST030,video_watch,Module2: Advanced Topics,,21.0
+2025-11-30 09:06:00,ST047,reading,Introduction,,5.0
+2025-11-30 09:20:00,ST030,download,Introduction,,
+2025-11-30 09:20:00,ST006,login,Module1: Basics,,
+2025-11-30 09:27:00,ST006,assignment_submit,Module1: Basics,69.0,26.0
+2025-11-30 09:48:00,ST006,assignment_submit,Module2: Advanced Topics,60.0,89.0
+2025-11-30 10:04:00,ST030,assignment_submit,Module2: Advanced Topics,75.0,133.0
+2025-11-30 10:15:00,ST026,logout,Module2: Advanced Topics,,
+2025-11-30 10:30:00,ST013,login,Module3: Practical Applications,,
+2025-11-30 11:12:00,ST037,logout,Module1: Basics,,
+2025-11-30 11:22:00,ST029,video_watch,Discussion Forum,,16.0
+2025-11-30 11:22:00,ST037,login,Module2: Advanced Topics,,
+2025-11-30 11:25:00,ST006,login,Final Project,,
+2025-11-30 11:30:00,ST010,login,Module4: Advanced Techniques,,
+2025-11-30 11:47:00,ST048,reading,Final Project,,17.0
+2025-11-30 11:47:00,ST037,login,Module3: Practical Applications,,
+2025-11-30 11:50:00,ST029,video_watch,Discussion Forum,,5.0
+2025-11-30 11:52:00,ST006,forum_post,Discussion Forum,,11.0
+2025-11-30 12:05:00,ST046,forum_post,Discussion Forum,,10.0
+2025-11-30 12:36:00,ST016,quiz_attempt,Module1: Basics,60.0,35.0
+2025-11-30 12:52:00,ST050,reading,Module2: Advanced Topics,,8.0
+2025-11-30 12:56:00,ST034,quiz_attempt,Final Project,55.0,18.0
+2025-11-30 13:41:00,ST032,login,Module2: Advanced Topics,,
+2025-11-30 14:05:00,ST034,forum_post,Introduction,,15.0
+2025-11-30 14:25:00,ST018,reading,Module2: Advanced Topics,,13.0
+2025-11-30 14:33:00,ST049,reading,Discussion Forum,,77.0
+2025-11-30 14:34:00,ST023,login,Introduction,,
+2025-11-30 14:53:00,ST046,forum_post,Module2: Advanced Topics,,16.0
+2025-11-30 14:57:00,ST046,assignment_submit,Introduction,85.0,82.0
+2025-11-30 15:20:00,ST009,video_watch,Module2: Advanced Topics,,6.0
+2025-11-30 15:43:00,ST009,video_watch,Module4: Advanced Techniques,,9.0
+2025-11-30 15:47:00,ST032,video_watch,Module2: Advanced Topics,,11.0
+2025-11-30 15:48:00,ST018,video_watch,Module2: Advanced Topics,,13.0
+2025-11-30 15:51:00,ST033,video_watch,Module3: Practical Applications,,21.0
+2025-11-30 16:01:00,ST004,forum_post,Module1: Basics,,11.0
+2025-11-30 16:04:00,ST023,video_watch,Module2: Advanced Topics,,15.0
+2025-11-30 16:12:00,ST032,video_watch,Module2: Advanced Topics,,8.0
+2025-11-30 16:20:00,ST002,quiz_attempt,Module4: Advanced Techniques,42.0,172.0
+2025-11-30 16:22:00,ST012,video_watch,Final Project,,122.0
+2025-11-30 17:03:00,ST043,login,Module4: Advanced Techniques,,
+2025-11-30 17:08:00,ST014,logout,Module3: Practical Applications,,
+2025-11-30 17:13:00,ST043,login,Module2: Advanced Topics,,
+2025-11-30 18:14:00,ST014,assignment_submit,Module2: Advanced Topics,99.0,30.0
+2025-11-30 18:21:00,ST043,video_watch,Module1: Basics,,11.0
+2025-11-30 18:34:00,ST043,quiz_attempt,Module4: Advanced Techniques,40.0,34.0
+2025-11-30 18:36:00,ST001,logout,Introduction,,
+2025-11-30 18:46:00,ST044,quiz_attempt,Module1: Basics,61.0,118.0
+2025-11-30 18:57:00,ST038,video_watch,Discussion Forum,,40.0
+2025-11-30 18:59:00,ST001,quiz_attempt,Introduction,92.0,69.0
+2025-11-30 19:02:00,ST014,forum_post,Module4: Advanced Techniques,,16.0
+2025-11-30 19:12:00,ST014,download,Introduction,,
+2025-11-30 19:21:00,ST014,login,Module2: Advanced Topics,,
+2025-11-30 19:27:00,ST038,assignment_submit,Module3: Practical Applications,75.0,37.0
+2025-11-30 19:54:00,ST001,login,Introduction,,
+2025-11-30 20:11:00,ST014,quiz_attempt,Module3: Practical Applications,71.0,20.0
+2025-11-30 20:13:00,ST017,video_watch,Module2: Advanced Topics,,16.0
+2025-11-30 20:16:00,ST014,forum_post,Module1: Basics,,16.0
+2025-11-30 20:26:00,ST038,video_watch,Discussion Forum,,6.0
+2025-11-30 20:48:00,ST017,logout,Introduction,,
+2025-11-30 21:35:00,ST043,assignment_submit,Module3: Practical Applications,59.0,103.0
+2025-11-30 21:40:00,ST038,login,Module2: Advanced Topics,,
+2025-12-01 08:12:00,ST006,login,Introduction,,
+2025-12-01 08:25:00,ST037,forum_post,Introduction,,5.0
+2025-12-01 08:27:00,ST007,logout,Module1: Basics,,
+2025-12-01 08:33:00,ST026,video_watch,Module1: Basics,,7.0
+2025-12-01 08:40:00,ST006,quiz_attempt,Module2: Advanced Topics,68.0,16.0
+2025-12-01 08:41:00,ST007,video_watch,Module3: Practical Applications,,8.0
+2025-12-01 08:47:00,ST047,forum_post,Module3: Practical Applications,,7.0
+2025-12-01 08:48:00,ST048,video_watch,Module3: Practical Applications,,50.0
+2025-12-01 08:59:00,ST030,quiz_attempt,Module2: Advanced Topics,96.0,41.0
+2025-12-01 09:00:00,ST006,login,Introduction,,
+2025-12-01 09:16:00,ST030,forum_post,Module4: Advanced Techniques,,27.0
+2025-12-01 09:16:00,ST028,reading,Module3: Practical Applications,,10.0
+2025-12-01 09:16:00,ST029,reading,Module2: Advanced Topics,,19.0
+2025-12-01 09:21:00,ST006,quiz_attempt,Module3: Practical Applications,52.0,17.0
+2025-12-01 09:44:00,ST007,reading,Module1: Basics,,87.0
+2025-12-01 10:10:00,ST029,login,Final Project,,
+2025-12-01 10:17:00,ST037,forum_post,Introduction,,17.0
+2025-12-01 10:18:00,ST039,quiz_attempt,Module2: Advanced Topics,85.0,70.0
+2025-12-01 10:22:00,ST035,forum_post,Module2: Advanced Topics,,9.0
+2025-12-01 10:27:00,ST010,video_watch,Module4: Advanced Techniques,,25.0
+2025-12-01 10:37:00,ST035,logout,Module4: Advanced Techniques,,
+2025-12-01 10:39:00,ST006,video_watch,Module3: Practical Applications,,26.0
+2025-12-01 10:47:00,ST030,assignment_submit,Module2: Advanced Topics,84.0,25.0
+2025-12-01 10:54:00,ST039,login,Final Project,,
+2025-12-01 11:00:00,ST026,quiz_attempt,Module1: Basics,65.0,19.0
+2025-12-01 11:07:00,ST006,login,Introduction,,
+2025-12-01 11:15:00,ST030,logout,Module3: Practical Applications,,
+2025-12-01 11:18:00,ST006,login,Discussion Forum,,
+2025-12-01 11:19:00,ST026,reading,Discussion Forum,,37.0
+2025-12-01 11:19:00,ST010,logout,Introduction,,
+2025-12-01 11:20:00,ST029,video_watch,Module4: Advanced Techniques,,22.0
+2025-12-01 12:14:00,ST050,logout,Module3: Practical Applications,,
+2025-12-01 12:44:00,ST011,video_watch,Discussion Forum,,66.0
+2025-12-01 12:48:00,ST018,login,Introduction,,
+2025-12-01 13:04:00,ST033,download,Module2: Advanced Topics,,
+2025-12-01 13:07:00,ST018,quiz_attempt,Module2: Advanced Topics,86.0,70.0
+2025-12-01 13:16:00,ST012,quiz_attempt,Final Project,94.0,17.0
+2025-12-01 13:29:00,ST004,video_watch,Module2: Advanced Topics,,23.0
+2025-12-01 13:31:00,ST033,video_watch,Module1: Basics,,5.0
+2025-12-01 13:34:00,ST018,download,Module4: Advanced Techniques,,
+2025-12-01 13:50:00,ST002,quiz_attempt,Module3: Practical Applications,56.0,73.0
+2025-12-01 13:51:00,ST002,assignment_submit,Module2: Advanced Topics,56.0,111.0
+2025-12-01 14:09:00,ST049,login,Final Project,,
+2025-12-01 14:21:00,ST027,video_watch,Introduction,,6.0
+2025-12-01 14:25:00,ST018,logout,Module1: Basics,,
+2025-12-01 14:31:00,ST040,reading,Module4: Advanced Techniques,,9.0
+2025-12-01 14:43:00,ST040,video_watch,Module2: Advanced Topics,,34.0
+2025-12-01 14:57:00,ST040,video_watch,Module1: Basics,,10.0
+2025-12-01 15:15:00,ST018,login,Module4: Advanced Techniques,,
+2025-12-01 15:18:00,ST027,login,Module3: Practical Applications,,
+2025-12-01 15:41:00,ST040,assignment_submit,Introduction,72.0,16.0
+2025-12-01 15:44:00,ST016,login,Module1: Basics,,
+2025-12-01 15:45:00,ST011,video_watch,Module2: Advanced Topics,,61.0
+2025-12-01 16:09:00,ST009,login,Module2: Advanced Topics,,
+2025-12-01 17:09:00,ST014,reading,Introduction,,14.0
+2025-12-01 17:27:00,ST014,login,Module3: Practical Applications,,
+2025-12-01 18:15:00,ST041,video_watch,Module4: Advanced Techniques,,16.0
+2025-12-01 18:19:00,ST022,assignment_submit,Introduction,40.0,36.0
+2025-12-01 18:28:00,ST031,video_watch,Module4: Advanced Techniques,,19.0
+2025-12-01 18:59:00,ST008,video_watch,Final Project,,23.0
+2025-12-01 19:12:00,ST043,video_watch,Introduction,,8.0
+2025-12-01 19:53:00,ST017,video_watch,Module2: Advanced Topics,,45.0
+2025-12-01 20:08:00,ST008,download,Module1: Basics,,
+2025-12-01 20:16:00,ST008,video_watch,Module1: Basics,,20.0
+2025-12-01 20:18:00,ST031,login,Module3: Practical Applications,,
+2025-12-01 20:36:00,ST031,assignment_submit,Module3: Practical Applications,62.0,17.0
+2025-12-01 20:45:00,ST021,quiz_attempt,Module1: Basics,67.0,38.0
+2025-12-01 21:55:00,ST031,video_watch,Module2: Advanced Topics,,51.0
+2025-12-02 08:01:00,ST026,login,Module2: Advanced Topics,,
+2025-12-02 08:01:00,ST047,video_watch,Module4: Advanced Techniques,,27.0
+2025-12-02 08:09:00,ST026,forum_post,Module3: Practical Applications,,6.0
+2025-12-02 08:10:00,ST026,forum_post,Module2: Advanced Topics,,6.0
+2025-12-02 08:14:00,ST047,assignment_submit,Module3: Practical Applications,49.0,23.0
+2025-12-02 08:16:00,ST010,reading,Introduction,,11.0
+2025-12-02 08:17:00,ST025,video_watch,Module1: Basics,,10.0
+2025-12-02 08:25:00,ST035,quiz_attempt,Module3: Practical Applications,89.0,243.0
+2025-12-02 08:29:00,ST019,forum_post,Module1: Basics,,9.0
+2025-12-02 08:31:00,ST037,video_watch,Final Project,,5.0
+2025-12-02 08:35:00,ST035,forum_post,Discussion Forum,,11.0
+2025-12-02 08:38:00,ST019,video_watch,Module1: Basics,,80.0
+2025-12-02 08:40:00,ST035,quiz_attempt,Module3: Practical Applications,100.0,83.0
+2025-12-02 08:41:00,ST019,download,Module3: Practical Applications,,
+2025-12-02 08:42:00,ST025,video_watch,Module1: Basics,,7.0
+2025-12-02 08:46:00,ST047,login,Introduction,,
+2025-12-02 09:13:00,ST010,login,Module1: Basics,,
+2025-12-02 09:30:00,ST039,login,Module1: Basics,,
+2025-12-02 09:51:00,ST030,video_watch,Module4: Advanced Techniques,,7.0
+2025-12-02 10:08:00,ST019,forum_post,Module2: Advanced Topics,,20.0
+2025-12-02 10:09:00,ST026,reading,Module4: Advanced Techniques,,32.0
+2025-12-02 10:31:00,ST037,video_watch,Discussion Forum,,7.0
+2025-12-02 10:35:00,ST026,reading,Final Project,,29.0
+2025-12-02 10:38:00,ST010,logout,Module4: Advanced Techniques,,
+2025-12-02 10:47:00,ST010,video_watch,Module4: Advanced Techniques,,33.0
+2025-12-02 11:07:00,ST010,quiz_attempt,Introduction,100.0,22.0
+2025-12-02 11:18:00,ST047,reading,Introduction,,66.0
+2025-12-02 11:29:00,ST019,assignment_submit,Module3: Practical Applications,65.0,62.0
+2025-12-02 11:35:00,ST035,reading,Module4: Advanced Techniques,,6.0
+2025-12-02 12:11:00,ST018,download,Module2: Advanced Topics,,
+2025-12-02 12:13:00,ST040,quiz_attempt,Module3: Practical Applications,66.0,64.0
+2025-12-02 12:14:00,ST045,login,Module3: Practical Applications,,
+2025-12-02 12:35:00,ST005,reading,Introduction,,59.0
+2025-12-02 12:42:00,ST032,forum_post,Module2: Advanced Topics,,8.0
+2025-12-02 12:56:00,ST049,logout,Module3: Practical Applications,,
+2025-12-02 13:26:00,ST034,video_watch,Module3: Practical Applications,,7.0
+2025-12-02 13:35:00,ST005,forum_post,Module2: Advanced Topics,,42.0
+2025-12-02 13:43:00,ST018,login,Module1: Basics,,
+2025-12-02 13:48:00,ST040,video_watch,Introduction,,43.0
+2025-12-02 13:49:00,ST040,reading,Introduction,,18.0
+2025-12-02 13:52:00,ST045,logout,Introduction,,
+2025-12-02 13:57:00,ST045,assignment_submit,Module1: Basics,90.0,40.0
+2025-12-02 13:57:00,ST049,video_watch,Final Project,,6.0
+2025-12-02 14:23:00,ST004,logout,Introduction,,
+2025-12-02 14:23:00,ST045,quiz_attempt,Module1: Basics,68.0,18.0
+2025-12-02 14:33:00,ST005,logout,Module3: Practical Applications,,
+2025-12-02 14:36:00,ST040,video_watch,Module2: Advanced Topics,,72.0
+2025-12-02 14:48:00,ST045,assignment_submit,Module2: Advanced Topics,98.0,43.0
+2025-12-02 15:04:00,ST032,login,Final Project,,
+2025-12-02 15:13:00,ST018,assignment_submit,Module2: Advanced Topics,100.0,56.0
+2025-12-02 15:19:00,ST004,video_watch,Module4: Advanced Techniques,,61.0
+2025-12-02 15:31:00,ST045,forum_post,Module1: Basics,,8.0
+2025-12-02 15:32:00,ST045,video_watch,Module2: Advanced Topics,,17.0
+2025-12-02 15:39:00,ST018,login,Discussion Forum,,
+2025-12-02 15:48:00,ST046,logout,Module2: Advanced Topics,,
+2025-12-02 15:48:00,ST012,quiz_attempt,Module4: Advanced Techniques,83.0,29.0
+2025-12-02 15:58:00,ST018,reading,Module2: Advanced Topics,,29.0
+2025-12-02 16:13:00,ST032,reading,Module2: Advanced Topics,,47.0
+2025-12-02 16:14:00,ST040,assignment_submit,Module4: Advanced Techniques,77.0,40.0
+2025-12-02 16:16:00,ST049,video_watch,Module4: Advanced Techniques,,40.0
+2025-12-02 16:18:00,ST033,assignment_submit,Module2: Advanced Topics,46.0,70.0
+2025-12-02 16:22:00,ST018,video_watch,Introduction,,31.0
+2025-12-02 16:24:00,ST049,video_watch,Module2: Advanced Topics,,12.0
+2025-12-02 16:36:00,ST046,download,Module1: Basics,,
+2025-12-02 16:39:00,ST046,assignment_submit,Module1: Basics,87.0,35.0
+2025-12-02 16:40:00,ST045,video_watch,Introduction,,21.0
+2025-12-02 16:43:00,ST050,reading,Module3: Practical Applications,,13.0
+2025-12-02 16:51:00,ST005,quiz_attempt,Final Project,40.0,45.0
+2025-12-02 17:06:00,ST044,quiz_attempt,Module3: Practical Applications,52.0,198.0
+2025-12-02 17:10:00,ST036,logout,Module1: Basics,,
+2025-12-02 17:22:00,ST003,download,Final Project,,
+2025-12-02 18:00:00,ST001,video_watch,Module1: Basics,,6.0
+2025-12-02 18:25:00,ST036,reading,Module2: Advanced Topics,,12.0
+2025-12-02 18:56:00,ST021,download,Module1: Basics,,
+2025-12-02 19:03:00,ST003,logout,Final Project,,
+2025-12-02 19:31:00,ST003,video_watch,Final Project,,19.0
+2025-12-02 19:51:00,ST014,video_watch,Introduction,,10.0
+2025-12-02 19:52:00,ST043,forum_post,Final Project,,16.0
+2025-12-02 19:57:00,ST041,video_watch,Module2: Advanced Topics,,5.0
+2025-12-02 20:01:00,ST041,video_watch,Module4: Advanced Techniques,,23.0
+2025-12-02 20:24:00,ST042,login,Module2: Advanced Topics,,
+2025-12-02 20:30:00,ST041,download,Module2: Advanced Topics,,
+2025-12-02 20:51:00,ST044,video_watch,Module1: Basics,,33.0
+2025-12-02 21:07:00,ST003,login,Module1: Basics,,
+2025-12-02 21:23:00,ST031,download,Final Project,,
+2025-12-03 08:44:00,ST007,download,Module3: Practical Applications,,
+2025-12-03 08:44:00,ST019,assignment_submit,Module1: Basics,56.0,15.0
+2025-12-03 08:51:00,ST039,forum_post,Module2: Advanced Topics,,31.0
+2025-12-03 08:57:00,ST037,logout,Module3: Practical Applications,,
+2025-12-03 08:58:00,ST019,login,Module3: Practical Applications,,
+2025-12-03 08:59:00,ST037,login,Module2: Advanced Topics,,
+2025-12-03 09:05:00,ST010,reading,Module3: Practical Applications,,31.0
+2025-12-03 09:31:00,ST007,login,Module4: Advanced Techniques,,
+2025-12-03 09:31:00,ST029,video_watch,Module2: Advanced Topics,,5.0
+2025-12-03 10:16:00,ST010,reading,Final Project,,28.0
+2025-12-03 10:21:00,ST019,video_watch,Discussion Forum,,21.0
+2025-12-03 11:01:00,ST029,reading,Introduction,,16.0
+2025-12-03 11:19:00,ST006,forum_post,Module2: Advanced Topics,,8.0
+2025-12-03 11:20:00,ST037,login,Module2: Advanced Topics,,
+2025-12-03 11:33:00,ST007,logout,Final Project,,
+2025-12-03 11:42:00,ST028,logout,Module3: Practical Applications,,
+2025-12-03 12:05:00,ST027,login,Module1: Basics,,
+2025-12-03 12:12:00,ST004,login,Final Project,,
+2025-12-03 12:19:00,ST034,video_watch,Module2: Advanced Topics,,22.0
+2025-12-03 12:20:00,ST016,video_watch,Module3: Practical Applications,,21.0
+2025-12-03 13:23:00,ST016,forum_post,Introduction,,9.0
+2025-12-03 13:43:00,ST032,assignment_submit,Module2: Advanced Topics,47.0,58.0
+2025-12-03 13:51:00,ST046,video_watch,Introduction,,13.0
+2025-12-03 13:59:00,ST033,quiz_attempt,Module3: Practical Applications,40.0,18.0
+2025-12-03 14:05:00,ST018,logout,Final Project,,
+2025-12-03 14:42:00,ST016,video_watch,Module2: Advanced Topics,,23.0
+2025-12-03 14:54:00,ST049,logout,Module3: Practical Applications,,
+2025-12-03 15:08:00,ST032,quiz_attempt,Module4: Advanced Techniques,40.0,41.0
+2025-12-03 15:13:00,ST009,video_watch,Module2: Advanced Topics,,15.0
+2025-12-03 15:40:00,ST046,download,Module1: Basics,,
+2025-12-03 15:51:00,ST018,forum_post,Module3: Practical Applications,,10.0
+2025-12-03 16:01:00,ST002,video_watch,Module3: Practical Applications,,10.0
+2025-12-03 16:11:00,ST034,logout,Introduction,,
+2025-12-03 16:16:00,ST049,quiz_attempt,Module3: Practical Applications,84.0,105.0
+2025-12-03 16:28:00,ST027,login,Module1: Basics,,
+2025-12-03 16:44:00,ST032,video_watch,Introduction,,8.0
+2025-12-03 17:36:00,ST017,logout,Module2: Advanced Topics,,
+2025-12-03 17:43:00,ST043,video_watch,Introduction,,28.0
+2025-12-03 17:46:00,ST003,assignment_submit,Module4: Advanced Techniques,52.0,80.0
+2025-12-03 18:01:00,ST043,reading,Module2: Advanced Topics,,41.0
+2025-12-03 18:02:00,ST041,video_watch,Module2: Advanced Topics,,47.0
+2025-12-03 18:03:00,ST041,login,Final Project,,
+2025-12-03 18:11:00,ST014,login,Discussion Forum,,
+2025-12-03 18:11:00,ST014,video_watch,Module3: Practical Applications,,5.0
+2025-12-03 18:12:00,ST022,download,Discussion Forum,,
+2025-12-03 18:29:00,ST017,assignment_submit,Final Project,89.0,31.0
+2025-12-03 18:34:00,ST036,logout,Module1: Basics,,
+2025-12-03 18:40:00,ST041,video_watch,Final Project,,22.0
+2025-12-03 18:58:00,ST014,assignment_submit,Module2: Advanced Topics,87.0,43.0
+2025-12-03 19:10:00,ST014,video_watch,Introduction,,44.0
+2025-12-03 19:15:00,ST003,video_watch,Module3: Practical Applications,,9.0
+2025-12-03 19:16:00,ST017,video_watch,Introduction,,58.0
+2025-12-03 19:22:00,ST021,reading,Module3: Practical Applications,,16.0
+2025-12-03 19:25:00,ST014,reading,Module4: Advanced Techniques,,12.0
+2025-12-03 19:36:00,ST001,login,Module1: Basics,,
+2025-12-03 19:40:00,ST036,login,Module1: Basics,,
+2025-12-03 19:48:00,ST044,video_watch,Module2: Advanced Topics,,94.0
+2025-12-03 20:04:00,ST001,login,Module1: Basics,,
+2025-12-03 20:08:00,ST022,login,Introduction,,
+2025-12-03 21:05:00,ST038,login,Module3: Practical Applications,,
+2025-12-03 21:08:00,ST043,quiz_attempt,Module1: Basics,69.0,19.0
+2025-12-03 21:21:00,ST001,quiz_attempt,Introduction,82.0,48.0
+2025-12-03 21:23:00,ST043,assignment_submit,Module2: Advanced Topics,40.0,26.0
+2025-12-03 21:38:00,ST041,quiz_attempt,Module2: Advanced Topics,46.0,35.0
+2025-12-04 08:01:00,ST029,assignment_submit,Module1: Basics,89.0,28.0
+2025-12-04 08:01:00,ST035,quiz_attempt,Module1: Basics,97.0,32.0
+2025-12-04 08:02:00,ST006,login,Module3: Practical Applications,,
+2025-12-04 08:18:00,ST029,assignment_submit,Module3: Practical Applications,99.0,38.0
+2025-12-04 08:28:00,ST013,forum_post,Final Project,,31.0
+2025-12-04 08:30:00,ST035,video_watch,Module1: Basics,,6.0
+2025-12-04 08:30:00,ST006,forum_post,Module1: Basics,,42.0
+2025-12-04 08:31:00,ST029,forum_post,Final Project,,15.0
+2025-12-04 08:34:00,ST029,logout,Final Project,,
+2025-12-04 08:34:00,ST020,assignment_submit,Module1: Basics,94.0,50.0
+2025-12-04 08:37:00,ST006,login,Module2: Advanced Topics,,
+2025-12-04 08:37:00,ST013,login,Final Project,,
+2025-12-04 08:43:00,ST029,logout,Module1: Basics,,
+2025-12-04 08:48:00,ST013,video_watch,Module1: Basics,,5.0
+2025-12-04 09:01:00,ST020,forum_post,Module4: Advanced Techniques,,11.0
+2025-12-04 09:11:00,ST013,video_watch,Final Project,,14.0
+2025-12-04 09:38:00,ST013,login,Module4: Advanced Techniques,,
+2025-12-04 09:45:00,ST029,reading,Introduction,,22.0
+2025-12-04 09:47:00,ST035,login,Introduction,,
+2025-12-04 09:57:00,ST006,login,Module3: Practical Applications,,
+2025-12-04 09:59:00,ST029,reading,Module3: Practical Applications,,59.0
+2025-12-04 10:30:00,ST039,video_watch,Discussion Forum,,17.0
+2025-12-04 10:32:00,ST013,quiz_attempt,Final Project,100.0,23.0
+2025-12-04 11:08:00,ST020,video_watch,Module2: Advanced Topics,,57.0
+2025-12-04 11:21:00,ST029,video_watch,Module1: Basics,,13.0
+2025-12-04 11:54:00,ST029,reading,Final Project,,86.0
+2025-12-04 11:55:00,ST039,reading,Discussion Forum,,51.0
+2025-12-04 12:06:00,ST040,video_watch,Discussion Forum,,12.0
+2025-12-04 12:42:00,ST023,logout,Final Project,,
+2025-12-04 12:55:00,ST040,assignment_submit,Introduction,55.0,154.0
+2025-12-04 13:12:00,ST050,logout,Module1: Basics,,
+2025-12-04 13:19:00,ST049,assignment_submit,Module3: Practical Applications,81.0,82.0
+2025-12-04 13:22:00,ST011,reading,Final Project,,32.0
+2025-12-04 13:40:00,ST027,video_watch,Final Project,,15.0
+2025-12-04 13:48:00,ST046,assignment_submit,Module2: Advanced Topics,78.0,21.0
+2025-12-04 13:49:00,ST004,forum_post,Introduction,,16.0
+2025-12-04 14:17:00,ST040,login,Module2: Advanced Topics,,
+2025-12-04 14:17:00,ST040,quiz_attempt,Module2: Advanced Topics,60.0,53.0
+2025-12-04 14:22:00,ST024,video_watch,Introduction,,11.0
+2025-12-04 14:39:00,ST050,quiz_attempt,Module3: Practical Applications,72.0,37.0
+2025-12-04 14:44:00,ST040,assignment_submit,Module1: Basics,68.0,122.0
+2025-12-04 14:44:00,ST011,assignment_submit,Module1: Basics,61.0,93.0
+2025-12-04 14:53:00,ST002,quiz_attempt,Module1: Basics,51.0,62.0
+2025-12-04 14:53:00,ST034,video_watch,Module3: Practical Applications,,66.0
+2025-12-04 15:32:00,ST033,video_watch,Introduction,,33.0
+2025-12-04 15:51:00,ST046,quiz_attempt,Final Project,60.0,27.0
+2025-12-04 15:53:00,ST005,forum_post,Module3: Practical Applications,,5.0
+2025-12-04 16:10:00,ST018,video_watch,Final Project,,31.0
+2025-12-04 16:29:00,ST024,quiz_attempt,Module1: Basics,51.0,59.0
+2025-12-04 16:30:00,ST005,quiz_attempt,Module1: Basics,48.0,146.0
+2025-12-04 16:54:00,ST027,login,Module3: Practical Applications,,
+2025-12-04 17:09:00,ST022,reading,Introduction,,45.0
+2025-12-04 17:22:00,ST003,reading,Introduction,,46.0
+2025-12-04 17:42:00,ST041,quiz_attempt,Module1: Basics,62.0,26.0
+2025-12-04 18:12:00,ST043,video_watch,Introduction,,73.0
+2025-12-04 18:19:00,ST042,video_watch,Module1: Basics,,17.0
+2025-12-04 18:29:00,ST043,login,Module2: Advanced Topics,,
+2025-12-04 18:47:00,ST001,forum_post,Module1: Basics,,11.0
+2025-12-04 19:11:00,ST044,video_watch,Discussion Forum,,22.0
+2025-12-04 19:37:00,ST044,reading,Module1: Basics,,19.0
+2025-12-04 19:53:00,ST036,video_watch,Module4: Advanced Techniques,,26.0
+2025-12-04 20:03:00,ST043,login,Module3: Practical Applications,,
+2025-12-04 20:21:00,ST017,forum_post,Module4: Advanced Techniques,,6.0
+2025-12-04 20:23:00,ST031,logout,Module4: Advanced Techniques,,
+2025-12-04 20:57:00,ST031,assignment_submit,Module3: Practical Applications,66.0,16.0
+2025-12-04 21:11:00,ST031,video_watch,Discussion Forum,,28.0
+2025-12-04 21:42:00,ST014,forum_post,Module1: Basics,,7.0
+2025-12-04 21:59:00,ST003,quiz_attempt,Final Project,40.0,54.0
+2025-12-05 08:02:00,ST007,video_watch,Module4: Advanced Techniques,,49.0
+2025-12-05 08:09:00,ST006,forum_post,Module1: Basics,,44.0
+2025-12-05 08:10:00,ST006,login,Introduction,,
+2025-12-05 08:12:00,ST026,video_watch,Module1: Basics,,59.0
+2025-12-05 08:13:00,ST030,login,Module4: Advanced Techniques,,
+2025-12-05 08:14:00,ST037,login,Module2: Advanced Topics,,
+2025-12-05 08:16:00,ST030,assignment_submit,Module2: Advanced Topics,94.0,68.0
+2025-12-05 08:27:00,ST037,video_watch,Module3: Practical Applications,,57.0
+2025-12-05 08:29:00,ST037,quiz_attempt,Introduction,90.0,23.0
+2025-12-05 08:41:00,ST048,login,Module2: Advanced Topics,,
+2025-12-05 08:54:00,ST006,login,Module2: Advanced Topics,,
+2025-12-05 08:57:00,ST030,logout,Module3: Practical Applications,,
+2025-12-05 08:58:00,ST048,reading,Final Project,,29.0
+2025-12-05 08:59:00,ST030,forum_post,Module3: Practical Applications,,20.0
+2025-12-05 09:08:00,ST019,reading,Module1: Basics,,73.0
+2025-12-05 09:17:00,ST019,video_watch,Module1: Basics,,50.0
+2025-12-05 09:44:00,ST037,forum_post,Module4: Advanced Techniques,,24.0
+2025-12-05 09:46:00,ST037,video_watch,Module4: Advanced Techniques,,16.0
+2025-12-05 09:57:00,ST037,forum_post,Final Project,,20.0
+2025-12-05 09:59:00,ST039,reading,Module2: Advanced Topics,,21.0
+2025-12-05 10:12:00,ST037,video_watch,Module1: Basics,,13.0
+2025-12-05 10:24:00,ST019,reading,Module1: Basics,,8.0
+2025-12-05 10:27:00,ST037,forum_post,Module3: Practical Applications,,6.0
+2025-12-05 10:37:00,ST019,login,Final Project,,
+2025-12-05 11:20:00,ST030,login,Module3: Practical Applications,,
+2025-12-05 11:34:00,ST007,logout,Final Project,,
+2025-12-05 11:49:00,ST026,video_watch,Introduction,,27.0
+2025-12-05 11:49:00,ST037,login,Discussion Forum,,
+2025-12-05 11:52:00,ST006,reading,Module2: Advanced Topics,,24.0
+2025-12-05 12:04:00,ST002,video_watch,Module1: Basics,,14.0
+2025-12-05 12:25:00,ST018,login,Module1: Basics,,
+2025-12-05 12:25:00,ST005,video_watch,Module1: Basics,,31.0
+2025-12-05 12:38:00,ST027,quiz_attempt,Module2: Advanced Topics,100.0,36.0
+2025-12-05 12:48:00,ST040,assignment_submit,Module1: Basics,74.0,77.0
+2025-12-05 12:49:00,ST004,reading,Discussion Forum,,24.0
+2025-12-05 12:52:00,ST034,forum_post,Module1: Basics,,7.0
+2025-12-05 12:58:00,ST046,video_watch,Final Project,,19.0
+2025-12-05 13:23:00,ST005,video_watch,Final Project,,51.0
+2025-12-05 13:29:00,ST040,forum_post,Module2: Advanced Topics,,12.0
+2025-12-05 13:32:00,ST005,video_watch,Module1: Basics,,10.0
+2025-12-05 13:44:00,ST002,video_watch,Introduction,,18.0
+2025-12-05 14:11:00,ST049,video_watch,Module2: Advanced Topics,,74.0
+2025-12-05 14:19:00,ST012,login,Discussion Forum,,
+2025-12-05 14:29:00,ST046,video_watch,Module1: Basics,,13.0
+2025-12-05 14:37:00,ST018,forum_post,Module3: Practical Applications,,10.0
+2025-12-05 14:45:00,ST046,login,Module3: Practical Applications,,
+2025-12-05 14:47:00,ST002,login,Module1: Basics,,
+2025-12-05 14:54:00,ST049,reading,Module2: Advanced Topics,,20.0
+2025-12-05 15:01:00,ST032,video_watch,Discussion Forum,,11.0
+2025-12-05 15:23:00,ST049,reading,Module2: Advanced Topics,,34.0
+2025-12-05 15:30:00,ST032,video_watch,Module2: Advanced Topics,,46.0
+2025-12-05 15:32:00,ST040,forum_post,Introduction,,24.0
+2025-12-05 15:33:00,ST005,video_watch,Module2: Advanced Topics,,8.0
+2025-12-05 15:35:00,ST023,quiz_attempt,Module2: Advanced Topics,45.0,42.0
+2025-12-05 15:36:00,ST016,reading,Introduction,,28.0
+2025-12-05 15:37:00,ST040,video_watch,Module1: Basics,,25.0
+2025-12-05 15:46:00,ST004,forum_post,Introduction,,27.0
+2025-12-05 15:59:00,ST005,quiz_attempt,Module4: Advanced Techniques,56.0,73.0
+2025-12-05 16:04:00,ST002,video_watch,Module1: Basics,,5.0
+2025-12-05 16:16:00,ST011,forum_post,Final Project,,12.0
+2025-12-05 16:17:00,ST032,quiz_attempt,Module1: Basics,56.0,29.0
+2025-12-05 16:22:00,ST011,logout,Module3: Practical Applications,,
+2025-12-05 16:25:00,ST016,assignment_submit,Module1: Basics,40.0,38.0
+2025-12-05 16:28:00,ST046,logout,Module3: Practical Applications,,
+2025-12-05 16:52:00,ST046,forum_post,Introduction,,24.0
+2025-12-05 17:03:00,ST036,forum_post,Module1: Basics,,5.0
+2025-12-05 17:06:00,ST042,login,Module1: Basics,,
+2025-12-05 17:40:00,ST043,video_watch,Final Project,,16.0
+2025-12-05 18:06:00,ST014,login,Module2: Advanced Topics,,
+2025-12-05 18:06:00,ST017,reading,Module2: Advanced Topics,,7.0
+2025-12-05 18:12:00,ST042,reading,Discussion Forum,,14.0
+2025-12-05 18:17:00,ST022,video_watch,Final Project,,22.0
+2025-12-05 18:20:00,ST036,video_watch,Module1: Basics,,15.0
+2025-12-05 18:25:00,ST031,login,Module3: Practical Applications,,
+2025-12-05 19:12:00,ST014,quiz_attempt,Module4: Advanced Techniques,88.0,72.0
+2025-12-05 19:12:00,ST043,download,Module1: Basics,,
+2025-12-05 19:15:00,ST031,video_watch,Module2: Advanced Topics,,17.0
+2025-12-05 20:00:00,ST031,logout,Module1: Basics,,
+2025-12-05 20:04:00,ST003,video_watch,Module4: Advanced Techniques,,14.0
+2025-12-05 20:23:00,ST003,login,Module3: Practical Applications,,
+2025-12-05 21:28:00,ST014,video_watch,Module2: Advanced Topics,,20.0
+2025-12-05 21:35:00,ST001,login,Module2: Advanced Topics,,
+2025-12-05 21:40:00,ST036,forum_post,Final Project,,11.0
+2025-12-05 21:43:00,ST003,logout,Discussion Forum,,
+2025-12-05 21:46:00,ST014,reading,Introduction,,9.0
+2025-12-05 21:58:00,ST008,reading,Module2: Advanced Topics,,40.0
+2025-12-06 08:02:00,ST010,assignment_submit,Module2: Advanced Topics,100.0,15.0
+2025-12-06 08:04:00,ST035,video_watch,Module1: Basics,,62.0
+2025-12-06 08:07:00,ST035,quiz_attempt,Module3: Practical Applications,94.0,24.0
+2025-12-06 08:11:00,ST010,quiz_attempt,Module2: Advanced Topics,100.0,46.0
+2025-12-06 08:11:00,ST013,logout,Module2: Advanced Topics,,
+2025-12-06 08:23:00,ST047,video_watch,Introduction,,5.0
+2025-12-06 08:24:00,ST029,video_watch,Module2: Advanced Topics,,10.0
+2025-12-06 08:32:00,ST007,video_watch,Introduction,,13.0
+2025-12-06 08:33:00,ST029,video_watch,Module4: Advanced Techniques,,17.0
+2025-12-06 08:37:00,ST013,reading,Final Project,,31.0
+2025-12-06 08:38:00,ST029,login,Introduction,,
+2025-12-06 08:38:00,ST029,reading,Module3: Practical Applications,,13.0
+2025-12-06 08:40:00,ST013,video_watch,Module2: Advanced Topics,,36.0
+2025-12-06 08:46:00,ST037,forum_post,Introduction,,24.0
+2025-12-06 08:48:00,ST013,video_watch,Discussion Forum,,5.0
+2025-12-06 08:49:00,ST037,video_watch,Module1: Basics,,28.0
+2025-12-06 08:57:00,ST007,assignment_submit,Module2: Advanced Topics,98.0,80.0
+2025-12-06 09:51:00,ST028,video_watch,Module1: Basics,,7.0
+2025-12-06 09:53:00,ST037,assignment_submit,Module2: Advanced Topics,77.0,30.0
+2025-12-06 10:00:00,ST013,login,Discussion Forum,,
+2025-12-06 10:23:00,ST037,quiz_attempt,Module2: Advanced Topics,89.0,111.0
+2025-12-06 10:27:00,ST007,video_watch,Module1: Basics,,7.0
+2025-12-06 10:27:00,ST029,forum_post,Module1: Basics,,5.0
+2025-12-06 10:29:00,ST039,quiz_attempt,Introduction,70.0,24.0
+2025-12-06 10:33:00,ST047,reading,Module3: Practical Applications,,30.0
+2025-12-06 10:34:00,ST013,logout,Module1: Basics,,
+2025-12-06 10:43:00,ST007,video_watch,Module1: Basics,,39.0
+2025-12-06 11:05:00,ST010,video_watch,Discussion Forum,,43.0
+2025-12-06 11:11:00,ST028,video_watch,Module1: Basics,,28.0
+2025-12-06 12:11:00,ST018,video_watch,Module2: Advanced Topics,,13.0
+2025-12-06 12:40:00,ST049,login,Module3: Practical Applications,,
+2025-12-06 12:56:00,ST027,video_watch,Discussion Forum,,11.0
+2025-12-06 13:05:00,ST018,logout,Module3: Practical Applications,,
+2025-12-06 13:15:00,ST033,quiz_attempt,Module2: Advanced Topics,40.0,31.0
+2025-12-06 13:16:00,ST018,login,Module1: Basics,,
+2025-12-06 14:00:00,ST018,assignment_submit,Module3: Practical Applications,90.0,53.0
+2025-12-06 14:03:00,ST049,video_watch,Introduction,,25.0
+2025-12-06 14:22:00,ST049,reading,Final Project,,76.0
+2025-12-06 14:24:00,ST009,download,Module2: Advanced Topics,,
+2025-12-06 14:43:00,ST040,assignment_submit,Introduction,92.0,18.0
+2025-12-06 14:54:00,ST004,video_watch,Module4: Advanced Techniques,,46.0
+2025-12-06 15:02:00,ST012,download,Module1: Basics,,
+2025-12-06 15:17:00,ST018,quiz_attempt,Final Project,77.0,72.0
+2025-12-06 15:22:00,ST004,quiz_attempt,Module2: Advanced Topics,100.0,53.0
+2025-12-06 16:13:00,ST040,forum_post,Module1: Basics,,7.0
+2025-12-06 16:17:00,ST050,reading,Introduction,,16.0
+2025-12-06 16:54:00,ST004,login,Module1: Basics,,
+2025-12-06 17:13:00,ST003,forum_post,Module3: Practical Applications,,10.0
+2025-12-06 17:36:00,ST036,quiz_attempt,Final Project,40.0,38.0
+2025-12-06 17:53:00,ST003,quiz_attempt,Module2: Advanced Topics,54.0,84.0
+2025-12-06 18:15:00,ST043,forum_post,Discussion Forum,,10.0
+2025-12-06 19:44:00,ST043,logout,Introduction,,
+2025-12-06 19:56:00,ST042,video_watch,Module3: Practical Applications,,7.0
+2025-12-06 20:07:00,ST021,video_watch,Module3: Practical Applications,,40.0
+2025-12-06 20:41:00,ST017,login,Introduction,,
+2025-12-06 20:54:00,ST036,login,Discussion Forum,,
+2025-12-06 21:18:00,ST021,video_watch,Discussion Forum,,14.0
+2025-12-06 21:28:00,ST042,quiz_attempt,Module1: Basics,62.0,17.0
+2025-12-06 21:41:00,ST003,quiz_attempt,Module1: Basics,56.0,47.0
+2025-12-07 08:02:00,ST020,assignment_submit,Module2: Advanced Topics,91.0,60.0
+2025-12-07 08:02:00,ST029,assignment_submit,Module3: Practical Applications,100.0,34.0
+2025-12-07 08:04:00,ST019,quiz_attempt,Introduction,74.0,75.0
+2025-12-07 08:04:00,ST010,forum_post,Final Project,,6.0
+2025-12-07 08:05:00,ST047,login,Discussion Forum,,
+2025-12-07 08:15:00,ST020,quiz_attempt,Module4: Advanced Techniques,71.0,103.0
+2025-12-07 08:18:00,ST026,forum_post,Module1: Basics,,7.0
+2025-12-07 08:29:00,ST029,quiz_attempt,Module1: Basics,100.0,20.0
+2025-12-07 08:34:00,ST029,video_watch,Introduction,,17.0
+2025-12-07 08:39:00,ST026,quiz_attempt,Module2: Advanced Topics,61.0,25.0
+2025-12-07 08:46:00,ST028,reading,Module4: Advanced Techniques,,9.0
+2025-12-07 08:54:00,ST010,logout,Module4: Advanced Techniques,,
+2025-12-07 09:05:00,ST010,assignment_submit,Final Project,85.0,17.0
+2025-12-07 09:30:00,ST026,video_watch,Module2: Advanced Topics,,23.0
+2025-12-07 09:48:00,ST026,login,Module2: Advanced Topics,,
+2025-12-07 10:17:00,ST025,forum_post,Module1: Basics,,15.0
+2025-12-07 10:22:00,ST025,video_watch,Introduction,,58.0
+2025-12-07 10:25:00,ST026,video_watch,Module2: Advanced Topics,,28.0
+2025-12-07 10:49:00,ST029,forum_post,Introduction,,12.0
+2025-12-07 10:50:00,ST028,video_watch,Module2: Advanced Topics,,31.0
+2025-12-07 10:56:00,ST047,assignment_submit,Module2: Advanced Topics,40.0,46.0
+2025-12-07 10:57:00,ST019,forum_post,Module2: Advanced Topics,,5.0
+2025-12-07 11:25:00,ST020,quiz_attempt,Module1: Basics,79.0,57.0
+2025-12-07 11:50:00,ST029,forum_post,Introduction,,29.0
+2025-12-07 12:14:00,ST049,reading,Module3: Practical Applications,,10.0
+2025-12-07 13:16:00,ST034,quiz_attempt,Module2: Advanced Topics,40.0,69.0
+2025-12-07 13:27:00,ST002,video_watch,Module2: Advanced Topics,,32.0
+2025-12-07 13:42:00,ST027,reading,Module3: Practical Applications,,27.0
+2025-12-07 13:53:00,ST034,video_watch,Introduction,,7.0
+2025-12-07 14:07:00,ST009,forum_post,Module4: Advanced Techniques,,11.0
+2025-12-07 14:09:00,ST005,video_watch,Module3: Practical Applications,,6.0
+2025-12-07 14:21:00,ST004,video_watch,Module2: Advanced Topics,,18.0
+2025-12-07 14:40:00,ST049,reading,Module1: Basics,,32.0
+2025-12-07 14:55:00,ST002,login,Module3: Practical Applications,,
+2025-12-07 15:15:00,ST009,quiz_attempt,Module3: Practical Applications,54.0,60.0
+2025-12-07 16:21:00,ST018,assignment_submit,Module2: Advanced Topics,77.0,68.0
+2025-12-07 16:24:00,ST009,forum_post,Module2: Advanced Topics,,9.0
+2025-12-07 16:41:00,ST018,video_watch,Module3: Practical Applications,,16.0
+2025-12-07 16:41:00,ST009,forum_post,Final Project,,6.0
+2025-12-07 16:43:00,ST018,video_watch,Final Project,,5.0
+2025-12-07 16:57:00,ST027,reading,Introduction,,34.0
+2025-12-07 17:03:00,ST041,quiz_attempt,Module2: Advanced Topics,41.0,38.0
+2025-12-07 17:27:00,ST038,logout,Module1: Basics,,
+2025-12-07 18:23:00,ST017,login,Module2: Advanced Topics,,
+2025-12-07 19:21:00,ST043,video_watch,Module2: Advanced Topics,,13.0
+2025-12-07 20:01:00,ST014,video_watch,Module3: Practical Applications,,6.0
+2025-12-07 21:09:00,ST044,login,Discussion Forum,,
+2025-12-07 21:11:00,ST038,video_watch,Final Project,,35.0
+2025-12-07 21:15:00,ST044,logout,Module2: Advanced Topics,,
+2025-12-07 21:52:00,ST042,logout,Module4: Advanced Techniques,,
+2025-12-08 08:05:00,ST035,video_watch,Module3: Practical Applications,,20.0
+2025-12-08 08:07:00,ST026,video_watch,Module2: Advanced Topics,,8.0
+2025-12-08 08:10:00,ST029,login,Module2: Advanced Topics,,
+2025-12-08 08:18:00,ST037,forum_post,Module4: Advanced Techniques,,26.0
+2025-12-08 08:24:00,ST010,logout,Module1: Basics,,
+2025-12-08 08:27:00,ST026,login,Introduction,,
+2025-12-08 08:33:00,ST013,logout,Introduction,,
+2025-12-08 08:42:00,ST035,assignment_submit,Module1: Basics,100.0,22.0
+2025-12-08 08:49:00,ST029,video_watch,Module2: Advanced Topics,,5.0
+2025-12-08 08:55:00,ST010,reading,Module2: Advanced Topics,,6.0
+2025-12-08 08:55:00,ST006,download,Module3: Practical Applications,,
+2025-12-08 08:55:00,ST029,assignment_submit,Module2: Advanced Topics,100.0,159.0
+2025-12-08 09:06:00,ST029,reading,Final Project,,20.0
+2025-12-08 09:28:00,ST028,login,Introduction,,
+2025-12-08 09:30:00,ST029,video_watch,Module4: Advanced Techniques,,14.0
+2025-12-08 09:37:00,ST020,assignment_submit,Module2: Advanced Topics,75.0,59.0
+2025-12-08 09:49:00,ST010,reading,Discussion Forum,,5.0
+2025-12-08 09:55:00,ST037,login,Module1: Basics,,
+2025-12-08 10:07:00,ST037,login,Introduction,,
+2025-12-08 10:16:00,ST037,reading,Module1: Basics,,18.0
+2025-12-08 10:20:00,ST028,forum_post,Module1: Basics,,27.0
+2025-12-08 10:29:00,ST006,reading,Module3: Practical Applications,,18.0
+2025-12-08 10:30:00,ST013,logout,Discussion Forum,,
+2025-12-08 10:30:00,ST025,assignment_submit,Module3: Practical Applications,40.0,44.0
+2025-12-08 10:46:00,ST007,logout,Final Project,,
+2025-12-08 11:07:00,ST020,reading,Final Project,,33.0
+2025-12-08 11:15:00,ST007,login,Module1: Basics,,
+2025-12-08 11:34:00,ST026,video_watch,Module4: Advanced Techniques,,13.0
+2025-12-08 11:45:00,ST037,video_watch,Module1: Basics,,5.0
+2025-12-08 11:46:00,ST047,video_watch,Module1: Basics,,21.0
+2025-12-08 11:49:00,ST029,video_watch,Module1: Basics,,14.0
+2025-12-08 11:57:00,ST028,quiz_attempt,Module2: Advanced Topics,100.0,72.0
+2025-12-08 11:58:00,ST030,reading,Final Project,,10.0
+2025-12-08 12:02:00,ST049,login,Discussion Forum,,
+2025-12-08 12:12:00,ST034,forum_post,Final Project,,5.0
+2025-12-08 12:31:00,ST023,forum_post,Module1: Basics,,6.0
+2025-12-08 12:42:00,ST050,forum_post,Introduction,,10.0
+2025-12-08 12:48:00,ST049,video_watch,Final Project,,23.0
+2025-12-08 13:03:00,ST050,forum_post,Module3: Practical Applications,,10.0
+2025-12-08 13:08:00,ST046,video_watch,Discussion Forum,,35.0
+2025-12-08 13:23:00,ST049,login,Final Project,,
+2025-12-08 13:32:00,ST040,quiz_attempt,Module4: Advanced Techniques,54.0,24.0
+2025-12-08 13:52:00,ST032,quiz_attempt,Module4: Advanced Techniques,44.0,21.0
+2025-12-08 13:52:00,ST040,quiz_attempt,Module2: Advanced Topics,75.0,30.0
+2025-12-08 13:57:00,ST002,video_watch,Module2: Advanced Topics,,7.0
+2025-12-08 14:04:00,ST050,assignment_submit,Module1: Basics,62.0,46.0
+2025-12-08 14:31:00,ST040,download,Introduction,,
+2025-12-08 14:31:00,ST011,reading,Module1: Basics,,13.0
+2025-12-08 14:45:00,ST012,quiz_attempt,Module1: Basics,82.0,29.0
+2025-12-08 14:49:00,ST018,login,Module1: Basics,,
+2025-12-08 15:08:00,ST046,login,Introduction,,
+2025-12-08 15:10:00,ST011,video_watch,Introduction,,14.0
+2025-12-08 15:11:00,ST046,assignment_submit,Module2: Advanced Topics,82.0,95.0
+2025-12-08 15:11:00,ST050,video_watch,Module1: Basics,,26.0
+2025-12-08 15:19:00,ST049,assignment_submit,Module3: Practical Applications,63.0,27.0
+2025-12-08 15:23:00,ST032,reading,Module4: Advanced Techniques,,20.0
+2025-12-08 15:47:00,ST040,login,Introduction,,
+2025-12-08 15:50:00,ST011,logout,Module2: Advanced Topics,,
+2025-12-08 16:00:00,ST032,video_watch,Module2: Advanced Topics,,26.0
+2025-12-08 16:19:00,ST040,logout,Final Project,,
+2025-12-08 16:20:00,ST027,quiz_attempt,Module3: Practical Applications,92.0,19.0
+2025-12-08 16:40:00,ST050,quiz_attempt,Module2: Advanced Topics,80.0,123.0
+2025-12-08 16:47:00,ST050,reading,Module3: Practical Applications,,28.0
+2025-12-08 16:49:00,ST034,quiz_attempt,Module2: Advanced Topics,66.0,67.0
+2025-12-08 16:53:00,ST027,forum_post,Module3: Practical Applications,,12.0
+2025-12-08 17:23:00,ST031,logout,Module2: Advanced Topics,,
+2025-12-08 17:24:00,ST041,quiz_attempt,Module4: Advanced Techniques,40.0,107.0
+2025-12-08 17:42:00,ST022,reading,Module2: Advanced Topics,,15.0
+2025-12-08 18:38:00,ST042,logout,Module1: Basics,,
+2025-12-08 19:17:00,ST021,logout,Module3: Practical Applications,,
+2025-12-08 20:29:00,ST044,quiz_attempt,Module3: Practical Applications,40.0,57.0
+2025-12-08 21:03:00,ST031,reading,Module2: Advanced Topics,,17.0
+2025-12-08 21:13:00,ST031,login,Module3: Practical Applications,,
+2025-12-08 21:18:00,ST031,quiz_attempt,Module3: Practical Applications,75.0,19.0
+2025-12-08 21:22:00,ST044,login,Introduction,,
+2025-12-08 21:38:00,ST021,assignment_submit,Module2: Advanced Topics,78.0,96.0
+2025-12-09 08:02:00,ST047,video_watch,Discussion Forum,,16.0
+2025-12-09 08:06:00,ST029,login,Module1: Basics,,
+2025-12-09 08:11:00,ST010,video_watch,Module1: Basics,,13.0
+2025-12-09 08:24:00,ST047,video_watch,Discussion Forum,,8.0
+2025-12-09 08:45:00,ST020,video_watch,Module1: Basics,,20.0
+2025-12-09 08:48:00,ST047,reading,Discussion Forum,,13.0
+2025-12-09 08:48:00,ST025,forum_post,Introduction,,12.0
+2025-12-09 09:08:00,ST047,video_watch,Module2: Advanced Topics,,39.0
+2025-12-09 09:24:00,ST006,reading,Introduction,,8.0
+2025-12-09 09:27:00,ST039,assignment_submit,Final Project,67.0,97.0
+2025-12-09 09:54:00,ST029,quiz_attempt,Module2: Advanced Topics,98.0,28.0
+2025-12-09 09:56:00,ST007,video_watch,Module3: Practical Applications,,60.0
+2025-12-09 10:14:00,ST029,video_watch,Module2: Advanced Topics,,12.0
+2025-12-09 10:16:00,ST007,quiz_attempt,Module3: Practical Applications,84.0,58.0
+2025-12-09 10:31:00,ST006,logout,Module2: Advanced Topics,,
+2025-12-09 10:46:00,ST029,forum_post,Module3: Practical Applications,,18.0
+2025-12-09 10:57:00,ST007,video_watch,Module1: Basics,,9.0
+2025-12-09 11:12:00,ST006,logout,Discussion Forum,,
+2025-12-09 11:20:00,ST006,forum_post,Final Project,,7.0
+2025-12-09 11:25:00,ST029,login,Introduction,,
+2025-12-09 11:34:00,ST047,video_watch,Module1: Basics,,17.0
+2025-12-09 11:46:00,ST039,forum_post,Introduction,,9.0
+2025-12-09 11:53:00,ST029,video_watch,Final Project,,86.0
+2025-12-09 12:01:00,ST032,login,Module1: Basics,,
+2025-12-09 12:09:00,ST032,reading,Module2: Advanced Topics,,53.0
+2025-12-09 12:28:00,ST009,video_watch,Module2: Advanced Topics,,32.0
+2025-12-09 12:43:00,ST046,video_watch,Final Project,,36.0
+2025-12-09 13:07:00,ST046,reading,Module3: Practical Applications,,73.0
+2025-12-09 13:17:00,ST027,quiz_attempt,Module3: Practical Applications,90.0,93.0
+2025-12-09 13:20:00,ST046,reading,Module1: Basics,,5.0
+2025-12-09 13:39:00,ST011,quiz_attempt,Module1: Basics,40.0,96.0
+2025-12-09 13:47:00,ST046,login,Final Project,,
+2025-12-09 13:51:00,ST046,video_watch,Final Project,,48.0
+2025-12-09 14:08:00,ST011,video_watch,Module2: Advanced Topics,,20.0
+2025-12-09 14:19:00,ST049,assignment_submit,Module3: Practical Applications,92.0,44.0
+2025-12-09 14:53:00,ST015,login,Module3: Practical Applications,,
+2025-12-09 15:17:00,ST033,logout,Module2: Advanced Topics,,
+2025-12-09 15:57:00,ST027,video_watch,Module2: Advanced Topics,,48.0
+2025-12-09 16:28:00,ST004,video_watch,Module1: Basics,,41.0
+2025-12-09 16:33:00,ST033,assignment_submit,Introduction,44.0,18.0
+2025-12-09 16:52:00,ST033,forum_post,Module4: Advanced Techniques,,9.0
+2025-12-09 16:53:00,ST034,assignment_submit,Module4: Advanced Techniques,53.0,111.0
+2025-12-09 17:32:00,ST001,quiz_attempt,Module1: Basics,100.0,27.0
+2025-12-09 17:39:00,ST042,logout,Introduction,,
+2025-12-09 17:52:00,ST038,quiz_attempt,Module2: Advanced Topics,94.0,40.0
+2025-12-09 18:38:00,ST042,video_watch,Introduction,,20.0
+2025-12-09 18:45:00,ST003,login,Module1: Basics,,
+2025-12-09 18:48:00,ST001,reading,Module3: Practical Applications,,37.0
+2025-12-09 19:13:00,ST043,quiz_attempt,Introduction,67.0,35.0
+2025-12-09 19:27:00,ST044,forum_post,Module2: Advanced Topics,,16.0
+2025-12-09 19:29:00,ST043,assignment_submit,Module1: Basics,40.0,89.0
+2025-12-09 19:59:00,ST042,video_watch,Module1: Basics,,88.0
+2025-12-09 20:44:00,ST003,quiz_attempt,Module1: Basics,46.0,34.0
+2025-12-09 20:49:00,ST001,quiz_attempt,Module1: Basics,100.0,54.0
+2025-12-09 20:52:00,ST038,quiz_attempt,Module1: Basics,72.0,139.0
+2025-12-09 21:13:00,ST038,login,Introduction,,
+2025-12-09 21:18:00,ST014,quiz_attempt,Module1: Basics,81.0,101.0
+2025-12-09 21:25:00,ST038,video_watch,Module1: Basics,,53.0
+2025-12-09 21:26:00,ST003,reading,Final Project,,23.0
+2025-12-09 21:34:00,ST008,logout,Final Project,,
+2025-12-09 21:43:00,ST008,reading,Module2: Advanced Topics,,8.0
+2025-12-10 08:06:00,ST047,assignment_submit,Final Project,48.0,21.0
+2025-12-10 08:21:00,ST028,video_watch,Discussion Forum,,14.0
+2025-12-10 08:25:00,ST037,video_watch,Final Project,,11.0
+2025-12-10 08:33:00,ST006,logout,Module3: Practical Applications,,
+2025-12-10 08:33:00,ST006,forum_post,Module3: Practical Applications,,19.0
+2025-12-10 08:39:00,ST020,login,Module2: Advanced Topics,,
+2025-12-10 08:46:00,ST026,reading,Module1: Basics,,13.0
+2025-12-10 08:48:00,ST037,download,Module3: Practical Applications,,
+2025-12-10 08:57:00,ST006,login,Module1: Basics,,
+2025-12-10 09:22:00,ST006,quiz_attempt,Module4: Advanced Techniques,66.0,21.0
+2025-12-10 09:26:00,ST035,quiz_attempt,Module4: Advanced Techniques,90.0,57.0
+2025-12-10 09:26:00,ST006,quiz_attempt,Module2: Advanced Topics,68.0,45.0
+2025-12-10 09:36:00,ST006,login,Module2: Advanced Topics,,
+2025-12-10 09:52:00,ST029,quiz_attempt,Module1: Basics,100.0,83.0
+2025-12-10 10:02:00,ST028,video_watch,Module1: Basics,,10.0
+2025-12-10 10:09:00,ST047,login,Module2: Advanced Topics,,
+2025-12-10 10:19:00,ST020,logout,Module2: Advanced Topics,,
+2025-12-10 10:21:00,ST006,forum_post,Final Project,,22.0
+2025-12-10 10:54:00,ST029,reading,Module1: Basics,,43.0
+2025-12-10 11:02:00,ST006,download,Introduction,,
+2025-12-10 11:07:00,ST037,assignment_submit,Final Project,82.0,15.0
+2025-12-10 11:19:00,ST047,quiz_attempt,Module1: Basics,55.0,23.0
+2025-12-10 11:22:00,ST029,assignment_submit,Module2: Advanced Topics,93.0,43.0
+2025-12-10 12:21:00,ST033,assignment_submit,Module1: Basics,47.0,223.0
+2025-12-10 12:36:00,ST045,forum_post,Module2: Advanced Topics,,5.0
+2025-12-10 12:38:00,ST018,video_watch,Module2: Advanced Topics,,6.0
+2025-12-10 12:44:00,ST034,forum_post,Module1: Basics,,17.0
+2025-12-10 12:51:00,ST018,forum_post,Module1: Basics,,7.0
+2025-12-10 12:59:00,ST045,reading,Module3: Practical Applications,,6.0
+2025-12-10 13:22:00,ST034,logout,Module1: Basics,,
+2025-12-10 13:30:00,ST012,video_watch,Module3: Practical Applications,,37.0
+2025-12-10 13:35:00,ST045,video_watch,Module2: Advanced Topics,,54.0
+2025-12-10 13:39:00,ST009,reading,Module4: Advanced Techniques,,99.0
+2025-12-10 13:44:00,ST045,quiz_attempt,Final Project,67.0,28.0
+2025-12-10 13:44:00,ST027,download,Module4: Advanced Techniques,,
+2025-12-10 13:47:00,ST024,video_watch,Discussion Forum,,55.0
+2025-12-10 13:51:00,ST032,forum_post,Module4: Advanced Techniques,,9.0
+2025-12-10 13:52:00,ST004,video_watch,Module3: Practical Applications,,23.0
+2025-12-10 14:56:00,ST016,video_watch,Introduction,,12.0
+2025-12-10 14:57:00,ST040,logout,Discussion Forum,,
+2025-12-10 15:06:00,ST024,login,Module3: Practical Applications,,
+2025-12-10 15:20:00,ST045,logout,Module3: Practical Applications,,
+2025-12-10 15:27:00,ST040,assignment_submit,Module1: Basics,82.0,58.0
+2025-12-10 15:43:00,ST004,quiz_attempt,Module2: Advanced Topics,100.0,50.0
+2025-12-10 15:53:00,ST045,reading,Discussion Forum,,9.0
+2025-12-10 16:00:00,ST032,forum_post,Module3: Practical Applications,,47.0
+2025-12-10 16:13:00,ST045,video_watch,Module2: Advanced Topics,,8.0
+2025-12-10 16:19:00,ST045,assignment_submit,Module3: Practical Applications,92.0,81.0
+2025-12-10 16:37:00,ST012,forum_post,Module1: Basics,,8.0
+2025-12-10 16:40:00,ST045,assignment_submit,Final Project,70.0,27.0
+2025-12-10 16:47:00,ST049,assignment_submit,Final Project,90.0,32.0
+2025-12-10 16:54:00,ST024,logout,Final Project,,
+2025-12-10 16:57:00,ST049,logout,Introduction,,
+2025-12-10 17:15:00,ST022,quiz_attempt,Module4: Advanced Techniques,40.0,28.0
+2025-12-10 17:23:00,ST008,quiz_attempt,Module1: Basics,42.0,40.0
+2025-12-10 17:31:00,ST022,assignment_submit,Module2: Advanced Topics,52.0,41.0
+2025-12-10 17:35:00,ST043,login,Module3: Practical Applications,,
+2025-12-10 17:58:00,ST003,video_watch,Module3: Practical Applications,,17.0
+2025-12-10 18:02:00,ST043,quiz_attempt,Module3: Practical Applications,44.0,81.0
+2025-12-10 18:22:00,ST017,quiz_attempt,Introduction,96.0,45.0
+2025-12-10 18:28:00,ST003,video_watch,Module1: Basics,,13.0
+2025-12-10 18:34:00,ST001,video_watch,Module3: Practical Applications,,14.0
+2025-12-10 18:53:00,ST042,forum_post,Discussion Forum,,12.0
+2025-12-10 18:59:00,ST038,video_watch,Module2: Advanced Topics,,10.0
+2025-12-10 20:02:00,ST017,forum_post,Module1: Basics,,13.0
+2025-12-10 20:24:00,ST022,login,Module1: Basics,,
+2025-12-10 20:53:00,ST008,logout,Discussion Forum,,
+2025-12-10 21:10:00,ST022,video_watch,Module1: Basics,,17.0
+2025-12-10 21:22:00,ST042,login,Module3: Practical Applications,,
+2025-12-10 21:33:00,ST041,download,Module3: Practical Applications,,
+2025-12-11 08:03:00,ST030,login,Discussion Forum,,
+2025-12-11 08:05:00,ST030,assignment_submit,Module3: Practical Applications,95.0,19.0
+2025-12-11 08:14:00,ST013,video_watch,Final Project,,10.0
+2025-12-11 08:15:00,ST037,reading,Module3: Practical Applications,,17.0
+2025-12-11 08:18:00,ST013,reading,Final Project,,33.0
+2025-12-11 08:25:00,ST035,login,Module4: Advanced Techniques,,
+2025-12-11 08:29:00,ST025,video_watch,Module2: Advanced Topics,,30.0
+2025-12-11 08:32:00,ST028,forum_post,Introduction,,25.0
+2025-12-11 08:37:00,ST007,video_watch,Final Project,,11.0
+2025-12-11 08:40:00,ST028,reading,Module2: Advanced Topics,,13.0
+2025-12-11 08:47:00,ST028,video_watch,Module2: Advanced Topics,,27.0
+2025-12-11 09:02:00,ST007,quiz_attempt,Module4: Advanced Techniques,65.0,85.0
+2025-12-11 09:19:00,ST007,login,Module2: Advanced Topics,,
+2025-12-11 09:51:00,ST025,forum_post,Final Project,,10.0
+2025-12-11 09:55:00,ST030,forum_post,Module2: Advanced Topics,,7.0
+2025-12-11 10:08:00,ST030,quiz_attempt,Module2: Advanced Topics,86.0,35.0
+2025-12-11 10:23:00,ST037,login,Module1: Basics,,
+2025-12-11 10:52:00,ST007,video_watch,Module2: Advanced Topics,,80.0
+2025-12-11 11:32:00,ST020,assignment_submit,Module1: Basics,66.0,225.0
+2025-12-11 11:34:00,ST037,login,Module3: Practical Applications,,
+2025-12-11 12:19:00,ST024,reading,Module3: Practical Applications,,9.0
+2025-12-11 12:43:00,ST002,login,Module1: Basics,,
+2025-12-11 12:52:00,ST011,login,Module1: Basics,,
+2025-12-11 13:07:00,ST050,forum_post,Introduction,,5.0
+2025-12-11 13:16:00,ST011,logout,Module2: Advanced Topics,,
+2025-12-11 13:24:00,ST018,login,Introduction,,
+2025-12-11 13:35:00,ST040,quiz_attempt,Module2: Advanced Topics,63.0,29.0
+2025-12-11 13:37:00,ST040,quiz_attempt,Module1: Basics,67.0,34.0
+2025-12-11 13:39:00,ST004,forum_post,Module1: Basics,,19.0
+2025-12-11 13:55:00,ST040,reading,Final Project,,12.0
+2025-12-11 14:18:00,ST032,video_watch,Module3: Practical Applications,,23.0
+2025-12-11 14:18:00,ST040,logout,Discussion Forum,,
+2025-12-11 14:24:00,ST045,login,Module2: Advanced Topics,,
+2025-12-11 14:24:00,ST024,login,Module4: Advanced Techniques,,
+2025-12-11 14:40:00,ST002,assignment_submit,Introduction,78.0,69.0
+2025-12-11 14:57:00,ST033,reading,Module4: Advanced Techniques,,39.0
+2025-12-11 15:18:00,ST034,assignment_submit,Module2: Advanced Topics,52.0,26.0
+2025-12-11 15:23:00,ST046,assignment_submit,Module4: Advanced Techniques,77.0,18.0
+2025-12-11 15:24:00,ST002,reading,Module3: Practical Applications,,27.0
+2025-12-11 15:30:00,ST040,login,Final Project,,
+2025-12-11 15:33:00,ST045,video_watch,Module3: Practical Applications,,27.0
+2025-12-11 15:39:00,ST018,forum_post,Introduction,,5.0
+2025-12-11 15:44:00,ST027,forum_post,Module4: Advanced Techniques,,7.0
+2025-12-11 15:47:00,ST004,assignment_submit,Module3: Practical Applications,100.0,33.0
+2025-12-11 15:51:00,ST046,video_watch,Introduction,,7.0
+2025-12-11 15:56:00,ST040,reading,Module2: Advanced Topics,,57.0
+2025-12-11 16:02:00,ST050,video_watch,Discussion Forum,,18.0
+2025-12-11 16:05:00,ST040,quiz_attempt,Module3: Practical Applications,70.0,90.0
+2025-12-11 16:27:00,ST050,logout,Module1: Basics,,
+2025-12-11 16:27:00,ST024,quiz_attempt,Module3: Practical Applications,49.0,43.0
+2025-12-11 16:29:00,ST034,video_watch,Final Project,,69.0
+2025-12-11 16:32:00,ST032,video_watch,Discussion Forum,,38.0
+2025-12-11 16:38:00,ST024,video_watch,Module3: Practical Applications,,6.0
+2025-12-11 16:46:00,ST046,quiz_attempt,Module3: Practical Applications,59.0,115.0
+2025-12-11 16:47:00,ST024,login,Introduction,,
+2025-12-11 17:12:00,ST043,quiz_attempt,Module2: Advanced Topics,64.0,54.0
+2025-12-11 17:20:00,ST001,download,Module2: Advanced Topics,,
+2025-12-11 17:39:00,ST003,forum_post,Module2: Advanced Topics,,16.0
+2025-12-11 18:13:00,ST017,forum_post,Module1: Basics,,35.0
+2025-12-11 18:17:00,ST014,login,Module3: Practical Applications,,
+2025-12-11 18:24:00,ST003,video_watch,Final Project,,37.0
+2025-12-11 18:28:00,ST041,video_watch,Module1: Basics,,19.0
+2025-12-11 18:29:00,ST044,video_watch,Module1: Basics,,12.0
+2025-12-11 18:52:00,ST001,video_watch,Discussion Forum,,5.0
+2025-12-11 18:55:00,ST043,reading,Module1: Basics,,17.0
+2025-12-11 18:55:00,ST044,quiz_attempt,Module1: Basics,65.0,139.0
+2025-12-11 19:05:00,ST017,video_watch,Final Project,,5.0
+2025-12-11 19:25:00,ST008,download,Module2: Advanced Topics,,
+2025-12-11 19:36:00,ST014,login,Introduction,,
+2025-12-11 19:38:00,ST008,login,Module4: Advanced Techniques,,
+2025-12-11 19:38:00,ST043,download,Module2: Advanced Topics,,
+2025-12-11 20:01:00,ST044,forum_post,Module4: Advanced Techniques,,6.0
+2025-12-11 20:18:00,ST003,quiz_attempt,Introduction,57.0,42.0
+2025-12-11 20:33:00,ST041,quiz_attempt,Module1: Basics,40.0,34.0
+2025-12-11 20:33:00,ST014,login,Module2: Advanced Topics,,
+2025-12-11 20:39:00,ST041,quiz_attempt,Module2: Advanced Topics,41.0,25.0
+2025-12-11 20:40:00,ST008,reading,Discussion Forum,,8.0
+2025-12-11 20:46:00,ST014,forum_post,Introduction,,12.0
+2025-12-11 20:51:00,ST043,logout,Module2: Advanced Topics,,
+2025-12-11 21:36:00,ST036,video_watch,Module1: Basics,,23.0
+2025-12-11 21:42:00,ST003,video_watch,Module4: Advanced Techniques,,7.0
+2025-12-12 08:01:00,ST047,forum_post,Module1: Basics,,10.0
+2025-12-12 08:03:00,ST047,assignment_submit,Module1: Basics,60.0,51.0
+2025-12-12 08:06:00,ST020,quiz_attempt,Module1: Basics,76.0,71.0
+2025-12-12 08:07:00,ST037,quiz_attempt,Module2: Advanced Topics,84.0,69.0
+2025-12-12 08:09:00,ST047,reading,Introduction,,14.0
+2025-12-12 08:11:00,ST020,quiz_attempt,Module2: Advanced Topics,93.0,135.0
+2025-12-12 08:16:00,ST047,quiz_attempt,Final Project,40.0,146.0
+2025-12-12 08:20:00,ST013,video_watch,Final Project,,7.0
+2025-12-12 08:26:00,ST037,quiz_attempt,Module1: Basics,80.0,110.0
+2025-12-12 08:29:00,ST006,forum_post,Module1: Basics,,22.0
+2025-12-12 08:39:00,ST026,login,Module1: Basics,,
+2025-12-12 08:46:00,ST035,login,Module4: Advanced Techniques,,
+2025-12-12 08:53:00,ST013,logout,Module1: Basics,,
+2025-12-12 08:53:00,ST020,video_watch,Module3: Practical Applications,,12.0
+2025-12-12 08:53:00,ST029,reading,Module1: Basics,,14.0
+2025-12-12 08:55:00,ST007,video_watch,Final Project,,6.0
+2025-12-12 08:57:00,ST013,logout,Module4: Advanced Techniques,,
+2025-12-12 08:59:00,ST037,quiz_attempt,Module2: Advanced Topics,80.0,65.0
+2025-12-12 09:00:00,ST020,login,Module2: Advanced Topics,,
+2025-12-12 09:24:00,ST035,video_watch,Module1: Basics,,11.0
+2025-12-12 09:28:00,ST026,reading,Module2: Advanced Topics,,18.0
+2025-12-12 09:46:00,ST037,forum_post,Discussion Forum,,7.0
+2025-12-12 09:49:00,ST035,assignment_submit,Module4: Advanced Techniques,100.0,75.0
+2025-12-12 10:16:00,ST006,quiz_attempt,Module2: Advanced Topics,74.0,56.0
+2025-12-12 10:21:00,ST037,login,Module2: Advanced Topics,,
+2025-12-12 10:44:00,ST029,assignment_submit,Module3: Practical Applications,91.0,122.0
+2025-12-12 11:01:00,ST029,reading,Introduction,,23.0
+2025-12-12 11:01:00,ST020,login,Module3: Practical Applications,,
+2025-12-12 11:15:00,ST006,logout,Module4: Advanced Techniques,,
+2025-12-12 11:32:00,ST013,login,Module3: Practical Applications,,
+2025-12-12 11:32:00,ST028,reading,Final Project,,68.0
+2025-12-12 11:35:00,ST007,login,Module1: Basics,,
+2025-12-12 11:53:00,ST006,quiz_attempt,Introduction,52.0,78.0
+2025-12-12 12:17:00,ST027,assignment_submit,Module1: Basics,100.0,82.0
+2025-12-12 12:30:00,ST045,login,Introduction,,
+2025-12-12 12:36:00,ST045,reading,Module3: Practical Applications,,30.0
+2025-12-12 12:48:00,ST032,video_watch,Module2: Advanced Topics,,6.0
+2025-12-12 12:49:00,ST049,download,Module3: Practical Applications,,
+2025-12-12 13:18:00,ST040,video_watch,Introduction,,64.0
+2025-12-12 13:18:00,ST027,video_watch,Introduction,,19.0
+2025-12-12 13:19:00,ST018,video_watch,Module3: Practical Applications,,21.0
+2025-12-12 13:22:00,ST040,login,Discussion Forum,,
+2025-12-12 13:59:00,ST046,assignment_submit,Module1: Basics,100.0,51.0
+2025-12-12 14:01:00,ST018,download,Final Project,,
+2025-12-12 14:21:00,ST023,logout,Module1: Basics,,
+2025-12-12 14:22:00,ST040,reading,Module3: Practical Applications,,13.0
+2025-12-12 14:43:00,ST049,video_watch,Module1: Basics,,50.0
+2025-12-12 14:45:00,ST045,logout,Module4: Advanced Techniques,,
+2025-12-12 15:11:00,ST023,logout,Introduction,,
+2025-12-12 15:14:00,ST046,login,Final Project,,
+2025-12-12 15:28:00,ST040,reading,Module2: Advanced Topics,,66.0
+2025-12-12 15:40:00,ST027,logout,Module2: Advanced Topics,,
+2025-12-12 15:41:00,ST045,assignment_submit,Module4: Advanced Techniques,88.0,21.0
+2025-12-12 15:57:00,ST032,logout,Module1: Basics,,
+2025-12-12 15:57:00,ST040,quiz_attempt,Final Project,61.0,118.0
+2025-12-12 16:05:00,ST045,assignment_submit,Final Project,75.0,55.0
+2025-12-12 16:13:00,ST049,download,Discussion Forum,,
+2025-12-12 16:29:00,ST018,video_watch,Introduction,,34.0
+2025-12-12 16:34:00,ST016,login,Introduction,,
+2025-12-12 16:37:00,ST046,video_watch,Module3: Practical Applications,,5.0
+2025-12-12 16:52:00,ST045,video_watch,Module4: Advanced Techniques,,32.0
+2025-12-12 18:15:00,ST041,forum_post,Module2: Advanced Topics,,22.0
+2025-12-12 18:16:00,ST031,logout,Module1: Basics,,
+2025-12-12 18:23:00,ST044,forum_post,Module2: Advanced Topics,,19.0
+2025-12-12 18:26:00,ST021,quiz_attempt,Module3: Practical Applications,74.0,18.0
+2025-12-12 18:43:00,ST031,video_watch,Discussion Forum,,40.0
+2025-12-12 18:58:00,ST014,video_watch,Module2: Advanced Topics,,13.0
+2025-12-12 19:56:00,ST014,assignment_submit,Module3: Practical Applications,96.0,183.0
+2025-12-12 20:26:00,ST042,login,Introduction,,
+2025-12-12 20:40:00,ST041,video_watch,Module4: Advanced Techniques,,9.0
+2025-12-12 21:15:00,ST042,login,Module1: Basics,,
+2025-12-12 21:32:00,ST031,quiz_attempt,Module4: Advanced Techniques,63.0,16.0
+2025-12-12 21:39:00,ST036,logout,Module3: Practical Applications,,
+2025-12-12 21:49:00,ST022,video_watch,Module1: Basics,,9.0
+2025-12-13 08:01:00,ST047,forum_post,Module3: Practical Applications,,9.0
+2025-12-13 08:09:00,ST013,video_watch,Introduction,,40.0
+2025-12-13 08:09:00,ST048,video_watch,Module1: Basics,,23.0
+2025-12-13 08:09:00,ST037,video_watch,Module1: Basics,,11.0
+2025-12-13 08:20:00,ST007,video_watch,Introduction,,40.0
+2025-12-13 08:30:00,ST029,forum_post,Module1: Basics,,5.0
+2025-12-13 08:37:00,ST019,download,Module1: Basics,,
+2025-12-13 08:43:00,ST019,quiz_attempt,Module4: Advanced Techniques,75.0,36.0
+2025-12-13 08:51:00,ST037,quiz_attempt,Module2: Advanced Topics,75.0,35.0
+2025-12-13 09:00:00,ST020,login,Discussion Forum,,
+2025-12-13 09:02:00,ST019,login,Discussion Forum,,
+2025-12-13 09:32:00,ST010,video_watch,Module2: Advanced Topics,,28.0
+2025-12-13 10:07:00,ST026,quiz_attempt,Module1: Basics,73.0,41.0
+2025-12-13 10:07:00,ST007,reading,Module1: Basics,,13.0
+2025-12-13 10:13:00,ST039,video_watch,Module3: Practical Applications,,51.0
+2025-12-13 10:28:00,ST029,video_watch,Discussion Forum,,50.0
+2025-12-13 10:31:00,ST037,video_watch,Final Project,,40.0
+2025-12-13 10:32:00,ST010,quiz_attempt,Module3: Practical Applications,81.0,36.0
+2025-12-13 10:44:00,ST048,forum_post,Module3: Practical Applications,,19.0
+2025-12-13 10:46:00,ST013,login,Module3: Practical Applications,,
+2025-12-13 10:54:00,ST048,video_watch,Module3: Practical Applications,,28.0
+2025-12-13 11:04:00,ST013,login,Introduction,,
+2025-12-13 11:11:00,ST026,download,Module1: Basics,,
+2025-12-13 11:11:00,ST006,forum_post,Module4: Advanced Techniques,,20.0
+2025-12-13 11:27:00,ST013,reading,Module2: Advanced Topics,,29.0
+2025-12-13 11:48:00,ST007,video_watch,Module2: Advanced Topics,,11.0
+2025-12-13 11:55:00,ST010,download,Module1: Basics,,
+2025-12-13 11:58:00,ST010,login,Module2: Advanced Topics,,
+2025-12-13 12:16:00,ST011,reading,Module3: Practical Applications,,15.0
+2025-12-13 12:32:00,ST040,forum_post,Introduction,,8.0
+2025-12-13 12:41:00,ST050,login,Module3: Practical Applications,,
+2025-12-13 12:53:00,ST011,forum_post,Module2: Advanced Topics,,23.0
+2025-12-13 13:39:00,ST018,assignment_submit,Module2: Advanced Topics,97.0,51.0
+2025-12-13 13:51:00,ST040,video_watch,Introduction,,62.0
+2025-12-13 13:52:00,ST018,login,Module1: Basics,,
+2025-12-13 14:06:00,ST050,reading,Module2: Advanced Topics,,28.0
+2025-12-13 14:16:00,ST049,forum_post,Final Project,,12.0
+2025-12-13 14:17:00,ST050,reading,Discussion Forum,,10.0
+2025-12-13 14:44:00,ST040,video_watch,Introduction,,6.0
+2025-12-13 14:57:00,ST018,quiz_attempt,Module1: Basics,100.0,30.0
+2025-12-13 15:19:00,ST040,login,Discussion Forum,,
+2025-12-13 16:01:00,ST032,video_watch,Module2: Advanced Topics,,5.0
+2025-12-13 16:03:00,ST032,video_watch,Module1: Basics,,8.0
+2025-12-13 16:04:00,ST050,video_watch,Module1: Basics,,22.0
+2025-12-13 16:25:00,ST018,video_watch,Module1: Basics,,13.0
+2025-12-13 16:49:00,ST049,logout,Module3: Practical Applications,,
+2025-12-13 16:52:00,ST011,logout,Module4: Advanced Techniques,,
+2025-12-13 17:19:00,ST042,quiz_attempt,Module3: Practical Applications,56.0,18.0
+2025-12-13 17:25:00,ST044,download,Introduction,,
+2025-12-13 17:32:00,ST014,assignment_submit,Module1: Basics,100.0,77.0
+2025-12-13 17:34:00,ST001,login,Discussion Forum,,
+2025-12-13 17:38:00,ST001,quiz_attempt,Module4: Advanced Techniques,76.0,60.0
+2025-12-13 17:46:00,ST003,login,Discussion Forum,,
+2025-12-13 17:56:00,ST031,forum_post,Introduction,,7.0
+2025-12-13 17:59:00,ST044,video_watch,Module3: Practical Applications,,17.0
+2025-12-13 18:11:00,ST044,login,Module2: Advanced Topics,,
+2025-12-13 18:23:00,ST014,assignment_submit,Introduction,100.0,28.0
+2025-12-13 18:38:00,ST021,reading,Module3: Practical Applications,,50.0
+2025-12-13 18:39:00,ST014,video_watch,Module3: Practical Applications,,26.0
+2025-12-13 18:42:00,ST014,download,Introduction,,
+2025-12-13 18:59:00,ST014,login,Module2: Advanced Topics,,
+2025-12-13 19:07:00,ST003,quiz_attempt,Module3: Practical Applications,48.0,172.0
+2025-12-13 19:09:00,ST041,quiz_attempt,Final Project,48.0,152.0
+2025-12-13 19:10:00,ST008,reading,Module2: Advanced Topics,,30.0
+2025-12-13 19:21:00,ST017,video_watch,Module1: Basics,,15.0
+2025-12-13 19:41:00,ST014,reading,Discussion Forum,,34.0
+2025-12-13 20:00:00,ST044,forum_post,Final Project,,16.0
+2025-12-13 20:06:00,ST008,download,Module1: Basics,,
+2025-12-13 20:06:00,ST014,login,Final Project,,
+2025-12-13 20:24:00,ST014,login,Module2: Advanced Topics,,
+2025-12-13 20:47:00,ST001,video_watch,Module1: Basics,,7.0
+2025-12-13 20:58:00,ST003,reading,Introduction,,65.0
+2025-12-13 21:10:00,ST041,assignment_submit,Module4: Advanced Techniques,44.0,60.0
+2025-12-13 21:13:00,ST008,video_watch,Module2: Advanced Topics,,23.0
+2025-12-13 21:15:00,ST044,login,Module4: Advanced Techniques,,
+2025-12-13 21:25:00,ST042,video_watch,Module1: Basics,,12.0
+2025-12-13 21:47:00,ST041,login,Module1: Basics,,
+2025-12-13 21:50:00,ST041,video_watch,Module1: Basics,,151.0
+2025-12-14 08:06:00,ST019,video_watch,Final Project,,6.0
+2025-12-14 08:06:00,ST035,reading,Discussion Forum,,11.0
+2025-12-14 08:07:00,ST007,video_watch,Module2: Advanced Topics,,12.0
+2025-12-14 08:32:00,ST028,reading,Final Project,,113.0
+2025-12-14 08:34:00,ST037,video_watch,Module1: Basics,,11.0
+2025-12-14 08:49:00,ST035,assignment_submit,Final Project,100.0,278.0
+2025-12-14 08:50:00,ST035,video_watch,Module3: Practical Applications,,14.0
+2025-12-14 08:53:00,ST039,forum_post,Module4: Advanced Techniques,,8.0
+2025-12-14 08:57:00,ST028,reading,Module2: Advanced Topics,,12.0
+2025-12-14 09:20:00,ST026,forum_post,Final Project,,12.0
+2025-12-14 09:29:00,ST037,quiz_attempt,Module2: Advanced Topics,82.0,18.0
+2025-12-14 10:03:00,ST028,forum_post,Introduction,,6.0
+2025-12-14 10:26:00,ST026,assignment_submit,Introduction,74.0,81.0
+2025-12-14 11:04:00,ST013,login,Module3: Practical Applications,,
+2025-12-14 11:06:00,ST028,video_watch,Final Project,,66.0
+2025-12-14 11:08:00,ST007,quiz_attempt,Module4: Advanced Techniques,85.0,99.0
+2025-12-14 11:09:00,ST010,logout,Discussion Forum,,
+2025-12-14 11:15:00,ST039,video_watch,Module2: Advanced Topics,,69.0
+2025-12-14 11:27:00,ST010,video_watch,Module4: Advanced Techniques,,29.0
+2025-12-14 12:04:00,ST049,video_watch,Introduction,,63.0
+2025-12-14 12:09:00,ST045,logout,Module4: Advanced Techniques,,
+2025-12-14 12:16:00,ST009,logout,Module1: Basics,,
+2025-12-14 12:17:00,ST040,quiz_attempt,Module2: Advanced Topics,62.0,95.0
+2025-12-14 12:39:00,ST011,download,Introduction,,
+2025-12-14 12:40:00,ST045,logout,Introduction,,
+2025-12-14 12:48:00,ST011,login,Module2: Advanced Topics,,
+2025-12-14 12:53:00,ST004,reading,Module2: Advanced Topics,,19.0
+2025-12-14 12:56:00,ST045,assignment_submit,Module3: Practical Applications,95.0,20.0
+2025-12-14 13:09:00,ST040,video_watch,Module2: Advanced Topics,,10.0
+2025-12-14 13:14:00,ST045,assignment_submit,Module1: Basics,100.0,17.0
+2025-12-14 13:19:00,ST024,download,Module3: Practical Applications,,
+2025-12-14 13:23:00,ST040,login,Module1: Basics,,
+2025-12-14 13:26:00,ST040,assignment_submit,Module2: Advanced Topics,72.0,150.0
+2025-12-14 13:31:00,ST011,login,Module2: Advanced Topics,,
+2025-12-14 13:33:00,ST049,login,Discussion Forum,,
+2025-12-14 13:34:00,ST033,forum_post,Module1: Basics,,6.0
+2025-12-14 13:46:00,ST033,video_watch,Module1: Basics,,22.0
+2025-12-14 13:51:00,ST018,assignment_submit,Module1: Basics,100.0,29.0
+2025-12-14 13:55:00,ST018,reading,Module4: Advanced Techniques,,27.0
+2025-12-14 14:00:00,ST016,logout,Introduction,,
+2025-12-14 14:01:00,ST015,quiz_attempt,Module4: Advanced Techniques,54.0,76.0
+2025-12-14 14:18:00,ST011,reading,Final Project,,17.0
+2025-12-14 14:27:00,ST050,login,Module2: Advanced Topics,,
+2025-12-14 14:30:00,ST027,video_watch,Discussion Forum,,51.0
+2025-12-14 14:30:00,ST015,quiz_attempt,Introduction,77.0,18.0
+2025-12-14 14:42:00,ST015,quiz_attempt,Final Project,44.0,35.0
+2025-12-14 14:49:00,ST045,assignment_submit,Introduction,100.0,52.0
+2025-12-14 14:57:00,ST033,login,Introduction,,
+2025-12-14 15:08:00,ST018,video_watch,Final Project,,25.0
+2025-12-14 15:22:00,ST012,login,Module2: Advanced Topics,,
+2025-12-14 15:22:00,ST034,quiz_attempt,Module1: Basics,80.0,40.0
+2025-12-14 15:28:00,ST015,logout,Module1: Basics,,
+2025-12-14 15:31:00,ST024,reading,Module4: Advanced Techniques,,19.0
+2025-12-14 15:37:00,ST040,quiz_attempt,Introduction,60.0,18.0
+2025-12-14 15:41:00,ST024,video_watch,Module2: Advanced Topics,,36.0
+2025-12-14 15:54:00,ST024,video_watch,Module1: Basics,,16.0
+2025-12-14 16:09:00,ST034,video_watch,Module4: Advanced Techniques,,15.0
+2025-12-14 16:26:00,ST034,assignment_submit,Module2: Advanced Topics,67.0,23.0
+2025-12-14 16:27:00,ST049,quiz_attempt,Module2: Advanced Topics,77.0,47.0
+2025-12-14 16:28:00,ST024,reading,Introduction,,13.0
+2025-12-14 16:45:00,ST011,video_watch,Final Project,,51.0
+2025-12-14 17:16:00,ST042,quiz_attempt,Module3: Practical Applications,40.0,71.0
+2025-12-14 17:22:00,ST003,assignment_submit,Module2: Advanced Topics,57.0,30.0
+2025-12-14 17:32:00,ST008,reading,Introduction,,47.0
+2025-12-14 17:37:00,ST017,video_watch,Module1: Basics,,35.0
+2025-12-14 18:00:00,ST017,reading,Introduction,,12.0
+2025-12-14 18:34:00,ST043,video_watch,Module3: Practical Applications,,21.0
+2025-12-14 18:45:00,ST041,reading,Module2: Advanced Topics,,18.0
+2025-12-14 18:46:00,ST003,login,Module3: Practical Applications,,
+2025-12-14 18:47:00,ST044,forum_post,Module2: Advanced Topics,,10.0
+2025-12-14 18:52:00,ST021,video_watch,Introduction,,17.0
+2025-12-14 19:41:00,ST042,quiz_attempt,Final Project,64.0,75.0
+2025-12-14 19:54:00,ST041,quiz_attempt,Module4: Advanced Techniques,52.0,34.0
+2025-12-14 20:45:00,ST041,quiz_attempt,Module2: Advanced Topics,53.0,92.0
+2025-12-14 21:06:00,ST003,video_watch,Discussion Forum,,75.0
+2025-12-15 08:02:00,ST035,video_watch,Module3: Practical Applications,,12.0
+2025-12-15 08:12:00,ST026,assignment_submit,Module1: Basics,68.0,17.0
+2025-12-15 08:16:00,ST026,reading,Introduction,,29.0
+2025-12-15 08:19:00,ST025,assignment_submit,Module3: Practical Applications,55.0,84.0
+2025-12-15 08:21:00,ST048,logout,Discussion Forum,,
+2025-12-15 08:32:00,ST026,assignment_submit,Introduction,64.0,18.0
+2025-12-15 08:33:00,ST020,quiz_attempt,Module3: Practical Applications,69.0,29.0
+2025-12-15 08:40:00,ST030,reading,Introduction,,5.0
+2025-12-15 08:50:00,ST048,video_watch,Module1: Basics,,31.0
+2025-12-15 08:54:00,ST006,logout,Module2: Advanced Topics,,
+2025-12-15 08:58:00,ST006,forum_post,Module4: Advanced Techniques,,18.0
+2025-12-15 09:03:00,ST048,forum_post,Module2: Advanced Topics,,19.0
+2025-12-15 09:23:00,ST020,assignment_submit,Final Project,76.0,25.0
+2025-12-15 09:45:00,ST030,forum_post,Discussion Forum,,6.0
+2025-12-15 09:53:00,ST035,video_watch,Module2: Advanced Topics,,5.0
+2025-12-15 10:01:00,ST048,logout,Module3: Practical Applications,,
+2025-12-15 10:26:00,ST025,video_watch,Module2: Advanced Topics,,39.0
+2025-12-15 10:44:00,ST020,reading,Module1: Basics,,8.0
+2025-12-15 10:52:00,ST026,video_watch,Module4: Advanced Techniques,,12.0
+2025-12-15 11:01:00,ST048,forum_post,Module2: Advanced Topics,,17.0
+2025-12-15 11:20:00,ST048,video_watch,Discussion Forum,,13.0
+2025-12-15 12:03:00,ST018,video_watch,Module3: Practical Applications,,5.0
+2025-12-15 12:04:00,ST024,reading,Module4: Advanced Techniques,,11.0
+2025-12-15 12:06:00,ST050,logout,Final Project,,
+2025-12-15 12:08:00,ST011,login,Final Project,,
+2025-12-15 12:15:00,ST016,video_watch,Module3: Practical Applications,,29.0
+2025-12-15 12:31:00,ST049,forum_post,Module2: Advanced Topics,,6.0
+2025-12-15 12:44:00,ST040,quiz_attempt,Module3: Practical Applications,40.0,40.0
+2025-12-15 13:08:00,ST012,logout,Module1: Basics,,
+2025-12-15 13:09:00,ST016,assignment_submit,Module1: Basics,40.0,28.0
+2025-12-15 13:24:00,ST016,assignment_submit,Module2: Advanced Topics,62.0,18.0
+2025-12-15 13:30:00,ST011,quiz_attempt,Introduction,67.0,24.0
+2025-12-15 13:51:00,ST024,quiz_attempt,Final Project,46.0,100.0
+2025-12-15 13:53:00,ST023,login,Module2: Advanced Topics,,
+2025-12-15 14:08:00,ST040,quiz_attempt,Module1: Basics,73.0,34.0
+2025-12-15 14:10:00,ST027,login,Introduction,,
+2025-12-15 14:12:00,ST009,forum_post,Module3: Practical Applications,,9.0
+2025-12-15 14:14:00,ST040,video_watch,Module4: Advanced Techniques,,40.0
+2025-12-15 14:24:00,ST004,download,Module1: Basics,,
+2025-12-15 14:32:00,ST016,video_watch,Module1: Basics,,10.0
+2025-12-15 14:45:00,ST050,assignment_submit,Module1: Basics,72.0,23.0
+2025-12-15 14:46:00,ST027,reading,Module1: Basics,,7.0
+2025-12-15 14:54:00,ST011,video_watch,Module2: Advanced Topics,,30.0
+2025-12-15 14:58:00,ST049,reading,Final Project,,7.0
+2025-12-15 15:08:00,ST016,quiz_attempt,Module2: Advanced Topics,40.0,28.0
+2025-12-15 15:10:00,ST009,video_watch,Module1: Basics,,54.0
+2025-12-15 15:29:00,ST049,login,Module1: Basics,,
+2025-12-15 15:44:00,ST050,login,Module3: Practical Applications,,
+2025-12-15 15:52:00,ST040,reading,Module3: Practical Applications,,16.0
+2025-12-15 16:20:00,ST018,video_watch,Introduction,,88.0
+2025-12-15 16:38:00,ST011,quiz_attempt,Module3: Practical Applications,71.0,15.0
+2025-12-15 16:41:00,ST023,video_watch,Module1: Basics,,15.0
+2025-12-15 16:46:00,ST050,quiz_attempt,Module2: Advanced Topics,77.0,59.0
+2025-12-15 16:55:00,ST011,assignment_submit,Introduction,71.0,75.0
+2025-12-15 17:03:00,ST003,forum_post,Module1: Basics,,14.0
+2025-12-15 17:10:00,ST043,reading,Module4: Advanced Techniques,,26.0
+2025-12-15 17:29:00,ST008,login,Discussion Forum,,
+2025-12-15 18:13:00,ST038,video_watch,Module2: Advanced Topics,,44.0
+2025-12-15 18:18:00,ST038,logout,Module4: Advanced Techniques,,
+2025-12-15 18:29:00,ST038,download,Module2: Advanced Topics,,
+2025-12-15 18:29:00,ST003,login,Module1: Basics,,
+2025-12-15 18:31:00,ST003,reading,Introduction,,5.0
+2025-12-15 18:34:00,ST031,video_watch,Module1: Basics,,11.0
+2025-12-15 18:49:00,ST041,quiz_attempt,Module3: Practical Applications,40.0,19.0
+2025-12-15 18:55:00,ST021,forum_post,Module2: Advanced Topics,,14.0
+2025-12-15 19:00:00,ST031,video_watch,Module3: Practical Applications,,23.0
+2025-12-15 19:02:00,ST021,video_watch,Module1: Basics,,70.0
+2025-12-15 19:22:00,ST031,forum_post,Module1: Basics,,11.0
+2025-12-15 19:38:00,ST031,video_watch,Module2: Advanced Topics,,8.0
+2025-12-15 19:41:00,ST044,logout,Discussion Forum,,
+2025-12-15 19:43:00,ST003,login,Introduction,,
+2025-12-15 20:48:00,ST038,video_watch,Module2: Advanced Topics,,57.0
+2025-12-15 21:15:00,ST008,reading,Module1: Basics,,31.0
+2025-12-15 21:21:00,ST008,forum_post,Module3: Practical Applications,,6.0
+2025-12-15 21:41:00,ST003,reading,Module2: Advanced Topics,,17.0
+2025-12-15 21:41:00,ST043,forum_post,Module3: Practical Applications,,7.0
+2025-12-15 21:42:00,ST003,video_watch,Module4: Advanced Techniques,,6.0
+2025-12-15 21:48:00,ST003,video_watch,Module2: Advanced Topics,,24.0
+2025-12-16 08:15:00,ST037,reading,Module4: Advanced Techniques,,6.0
+2025-12-16 08:17:00,ST007,video_watch,Module2: Advanced Topics,,5.0
+2025-12-16 08:21:00,ST039,reading,Final Project,,103.0
+2025-12-16 08:26:00,ST007,quiz_attempt,Module2: Advanced Topics,67.0,55.0
+2025-12-16 08:49:00,ST020,quiz_attempt,Module1: Basics,84.0,105.0
+2025-12-16 08:59:00,ST020,logout,Module1: Basics,,
+2025-12-16 09:31:00,ST048,assignment_submit,Module1: Basics,100.0,17.0
+2025-12-16 09:37:00,ST007,assignment_submit,Module3: Practical Applications,79.0,19.0
+2025-12-16 09:59:00,ST007,video_watch,Module2: Advanced Topics,,17.0
+2025-12-16 10:19:00,ST020,video_watch,Discussion Forum,,27.0
+2025-12-16 10:24:00,ST048,video_watch,Module2: Advanced Topics,,5.0
+2025-12-16 10:24:00,ST048,video_watch,Module2: Advanced Topics,,17.0
+2025-12-16 10:44:00,ST007,download,Module1: Basics,,
+2025-12-16 10:59:00,ST048,reading,Module1: Basics,,15.0
+2025-12-16 11:17:00,ST048,quiz_attempt,Module4: Advanced Techniques,100.0,23.0
+2025-12-16 11:35:00,ST035,logout,Module2: Advanced Topics,,
+2025-12-16 11:46:00,ST048,video_watch,Module1: Basics,,16.0
+2025-12-16 11:47:00,ST020,quiz_attempt,Final Project,76.0,22.0
+2025-12-16 11:58:00,ST039,reading,Final Project,,42.0
+2025-12-16 12:21:00,ST040,reading,Module4: Advanced Techniques,,64.0
+2025-12-16 12:23:00,ST049,reading,Module3: Practical Applications,,10.0
+2025-12-16 12:31:00,ST040,reading,Discussion Forum,,7.0
+2025-12-16 12:49:00,ST009,login,Module3: Practical Applications,,
+2025-12-16 13:12:00,ST011,quiz_attempt,Module2: Advanced Topics,72.0,50.0
+2025-12-16 13:18:00,ST032,quiz_attempt,Module2: Advanced Topics,52.0,52.0
+2025-12-16 13:25:00,ST015,download,Module1: Basics,,
+2025-12-16 13:32:00,ST040,assignment_submit,Module2: Advanced Topics,54.0,82.0
+2025-12-16 13:33:00,ST024,download,Module2: Advanced Topics,,
+2025-12-16 13:42:00,ST027,login,Module2: Advanced Topics,,
+2025-12-16 13:45:00,ST032,login,Module1: Basics,,
+2025-12-16 13:56:00,ST023,forum_post,Module2: Advanced Topics,,10.0
+2025-12-16 14:14:00,ST040,video_watch,Module3: Practical Applications,,5.0
+2025-12-16 14:19:00,ST024,login,Module3: Practical Applications,,
+2025-12-16 14:20:00,ST011,quiz_attempt,Module4: Advanced Techniques,71.0,21.0
+2025-12-16 14:22:00,ST045,quiz_attempt,Module1: Basics,91.0,25.0
+2025-12-16 14:28:00,ST024,video_watch,Module1: Basics,,5.0
+2025-12-16 14:33:00,ST009,video_watch,Module2: Advanced Topics,,27.0
+2025-12-16 14:52:00,ST040,forum_post,Module2: Advanced Topics,,10.0
+2025-12-16 14:53:00,ST024,assignment_submit,Introduction,82.0,17.0
+2025-12-16 14:55:00,ST009,login,Discussion Forum,,
+2025-12-16 15:05:00,ST011,forum_post,Discussion Forum,,19.0
+2025-12-16 15:09:00,ST027,assignment_submit,Module2: Advanced Topics,100.0,96.0
+2025-12-16 15:20:00,ST040,video_watch,Final Project,,28.0
+2025-12-16 15:54:00,ST032,logout,Introduction,,
+2025-12-16 15:57:00,ST033,login,Introduction,,
+2025-12-16 16:16:00,ST012,forum_post,Discussion Forum,,5.0
+2025-12-16 16:17:00,ST012,video_watch,Module3: Practical Applications,,21.0
+2025-12-16 16:22:00,ST004,video_watch,Module1: Basics,,6.0
+2025-12-16 16:34:00,ST045,login,Introduction,,
+2025-12-16 16:46:00,ST040,video_watch,Module3: Practical Applications,,5.0
+2025-12-16 17:06:00,ST001,download,Module3: Practical Applications,,
+2025-12-16 17:17:00,ST044,video_watch,Discussion Forum,,16.0
+2025-12-16 17:19:00,ST014,quiz_attempt,Module1: Basics,81.0,20.0
+2025-12-16 17:23:00,ST044,video_watch,Module3: Practical Applications,,40.0
+2025-12-16 17:32:00,ST038,video_watch,Module2: Advanced Topics,,13.0
+2025-12-16 17:35:00,ST008,reading,Module4: Advanced Techniques,,8.0
+2025-12-16 17:59:00,ST038,video_watch,Module3: Practical Applications,,26.0
+2025-12-16 18:08:00,ST014,quiz_attempt,Module4: Advanced Techniques,100.0,88.0
+2025-12-16 19:08:00,ST031,login,Module3: Practical Applications,,
+2025-12-16 19:47:00,ST044,login,Module3: Practical Applications,,
+2025-12-16 19:51:00,ST042,download,Module1: Basics,,
+2025-12-16 20:06:00,ST038,reading,Final Project,,68.0
+2025-12-16 20:33:00,ST017,reading,Module1: Basics,,39.0
+2025-12-16 20:33:00,ST043,quiz_attempt,Module1: Basics,40.0,19.0
+2025-12-16 20:37:00,ST038,forum_post,Introduction,,40.0
+2025-12-16 20:38:00,ST043,quiz_attempt,Module4: Advanced Techniques,40.0,25.0
+2025-12-16 21:05:00,ST031,download,Module4: Advanced Techniques,,
+2025-12-16 21:17:00,ST021,login,Module2: Advanced Topics,,
+2025-12-16 21:18:00,ST042,logout,Module4: Advanced Techniques,,
+2025-12-16 21:44:00,ST021,video_watch,Module1: Basics,,20.0
+2025-12-16 21:59:00,ST008,quiz_attempt,Module3: Practical Applications,40.0,89.0
+2025-12-17 08:15:00,ST020,video_watch,Module4: Advanced Techniques,,8.0
+2025-12-17 08:26:00,ST037,forum_post,Final Project,,11.0
+2025-12-17 08:33:00,ST010,assignment_submit,Module1: Basics,100.0,28.0
+2025-12-17 08:37:00,ST010,download,Module3: Practical Applications,,
+2025-12-17 08:42:00,ST007,login,Module1: Basics,,
+2025-12-17 08:54:00,ST037,video_watch,Introduction,,5.0
+2025-12-17 09:16:00,ST037,login,Module2: Advanced Topics,,
+2025-12-17 09:27:00,ST013,video_watch,Final Project,,36.0
+2025-12-17 09:28:00,ST010,reading,Introduction,,16.0
+2025-12-17 10:45:00,ST037,assignment_submit,Module2: Advanced Topics,71.0,16.0
+2025-12-17 10:59:00,ST007,video_watch,Module2: Advanced Topics,,16.0
+2025-12-17 11:15:00,ST025,forum_post,Introduction,,22.0
+2025-12-17 11:37:00,ST037,assignment_submit,Module2: Advanced Topics,62.0,33.0
+2025-12-17 11:37:00,ST007,forum_post,Introduction,,22.0
+2025-12-17 11:43:00,ST037,video_watch,Introduction,,49.0
+2025-12-17 11:48:00,ST007,assignment_submit,Module1: Basics,88.0,97.0
+2025-12-17 12:00:00,ST004,video_watch,Module3: Practical Applications,,64.0
+2025-12-17 12:06:00,ST024,logout,Module4: Advanced Techniques,,
+2025-12-17 12:11:00,ST032,login,Module1: Basics,,
+2025-12-17 12:20:00,ST040,logout,Module4: Advanced Techniques,,
+2025-12-17 12:25:00,ST011,quiz_attempt,Module2: Advanced Topics,66.0,78.0
+2025-12-17 12:33:00,ST040,logout,Introduction,,
+2025-12-17 12:41:00,ST034,video_watch,Introduction,,18.0
+2025-12-17 12:46:00,ST011,quiz_attempt,Module3: Practical Applications,67.0,25.0
+2025-12-17 12:46:00,ST050,video_watch,Module1: Basics,,14.0
+2025-12-17 12:53:00,ST050,assignment_submit,Module1: Basics,82.0,15.0
+2025-12-17 13:00:00,ST027,forum_post,Final Project,,29.0
+2025-12-17 13:13:00,ST009,assignment_submit,Module2: Advanced Topics,49.0,16.0
+2025-12-17 13:14:00,ST040,quiz_attempt,Module1: Basics,70.0,31.0
+2025-12-17 13:18:00,ST040,forum_post,Module1: Basics,,33.0
+2025-12-17 13:19:00,ST050,video_watch,Module3: Practical Applications,,8.0
+2025-12-17 13:23:00,ST027,video_watch,Introduction,,27.0
+2025-12-17 13:26:00,ST033,download,Module2: Advanced Topics,,
+2025-12-17 13:41:00,ST040,assignment_submit,Module3: Practical Applications,62.0,16.0
+2025-12-17 13:44:00,ST024,video_watch,Introduction,,59.0
+2025-12-17 13:51:00,ST024,video_watch,Module2: Advanced Topics,,30.0
+2025-12-17 14:29:00,ST050,forum_post,Module1: Basics,,17.0
+2025-12-17 14:36:00,ST015,video_watch,Discussion Forum,,5.0
+2025-12-17 14:40:00,ST024,quiz_attempt,Final Project,40.0,44.0
+2025-12-17 15:02:00,ST040,quiz_attempt,Module2: Advanced Topics,59.0,24.0
+2025-12-17 15:10:00,ST049,forum_post,Module1: Basics,,25.0
+2025-12-17 15:20:00,ST024,login,Module2: Advanced Topics,,
+2025-12-17 15:20:00,ST024,quiz_attempt,Module3: Practical Applications,40.0,155.0
+2025-12-17 15:22:00,ST024,logout,Module2: Advanced Topics,,
+2025-12-17 15:29:00,ST002,logout,Module1: Basics,,
+2025-12-17 15:44:00,ST024,video_watch,Module2: Advanced Topics,,9.0
+2025-12-17 15:57:00,ST011,quiz_attempt,Module2: Advanced Topics,66.0,37.0
+2025-12-17 15:58:00,ST012,forum_post,Introduction,,7.0
+2025-12-17 16:03:00,ST018,forum_post,Final Project,,8.0
+2025-12-17 16:05:00,ST002,quiz_attempt,Module1: Basics,62.0,19.0
+2025-12-17 16:26:00,ST011,quiz_attempt,Module1: Basics,75.0,75.0
+2025-12-17 16:31:00,ST011,logout,Module3: Practical Applications,,
+2025-12-17 16:38:00,ST032,logout,Module2: Advanced Topics,,
+2025-12-17 16:43:00,ST046,video_watch,Module2: Advanced Topics,,29.0
+2025-12-17 16:49:00,ST040,quiz_attempt,Module3: Practical Applications,59.0,26.0
+2025-12-17 16:58:00,ST050,video_watch,Module1: Basics,,16.0
+2025-12-17 17:25:00,ST003,login,Discussion Forum,,
+2025-12-17 17:56:00,ST003,quiz_attempt,Module1: Basics,46.0,99.0
+2025-12-17 18:20:00,ST044,reading,Module3: Practical Applications,,10.0
+2025-12-17 18:21:00,ST043,video_watch,Module1: Basics,,7.0
+2025-12-17 18:40:00,ST021,login,Final Project,,
+2025-12-17 18:46:00,ST041,video_watch,Module1: Basics,,23.0
+2025-12-17 18:54:00,ST031,assignment_submit,Module2: Advanced Topics,59.0,15.0
+2025-12-17 19:01:00,ST021,video_watch,Discussion Forum,,44.0
+2025-12-17 19:04:00,ST036,reading,Introduction,,16.0
+2025-12-17 19:11:00,ST038,login,Final Project,,
+2025-12-17 19:12:00,ST003,download,Module4: Advanced Techniques,,
+2025-12-17 19:44:00,ST003,video_watch,Module1: Basics,,12.0
+2025-12-17 19:44:00,ST003,login,Introduction,,
+2025-12-17 19:46:00,ST038,quiz_attempt,Introduction,93.0,26.0
+2025-12-17 19:51:00,ST043,video_watch,Discussion Forum,,27.0
+2025-12-17 20:29:00,ST008,login,Module1: Basics,,
+2025-12-17 20:39:00,ST044,download,Module1: Basics,,
+2025-12-17 20:49:00,ST041,assignment_submit,Module3: Practical Applications,40.0,19.0
+2025-12-17 20:58:00,ST003,video_watch,Final Project,,10.0
+2025-12-17 21:17:00,ST031,video_watch,Module2: Advanced Topics,,16.0
+2025-12-17 21:24:00,ST003,video_watch,Discussion Forum,,5.0
+2025-12-17 21:32:00,ST043,download,Module1: Basics,,
+2025-12-17 21:33:00,ST041,video_watch,Module1: Basics,,13.0
+2025-12-17 21:34:00,ST001,quiz_attempt,Module2: Advanced Topics,100.0,24.0
+2025-12-18 08:01:00,ST037,login,Module1: Basics,,
+2025-12-18 08:10:00,ST037,quiz_attempt,Module3: Practical Applications,78.0,60.0
+2025-12-18 08:22:00,ST028,video_watch,Module1: Basics,,20.0
+2025-12-18 08:38:00,ST013,download,Module2: Advanced Topics,,
+2025-12-18 08:51:00,ST037,video_watch,Module2: Advanced Topics,,46.0
+2025-12-18 08:54:00,ST013,login,Introduction,,
+2025-12-18 08:54:00,ST013,logout,Discussion Forum,,
+2025-12-18 09:30:00,ST019,video_watch,Module2: Advanced Topics,,6.0
+2025-12-18 09:34:00,ST019,forum_post,Module1: Basics,,5.0
+2025-12-18 10:07:00,ST047,video_watch,Module1: Basics,,11.0
+2025-12-18 10:14:00,ST047,login,Module1: Basics,,
+2025-12-18 11:05:00,ST037,video_watch,Final Project,,20.0
+2025-12-18 11:06:00,ST035,reading,Module2: Advanced Topics,,22.0
+2025-12-18 11:18:00,ST019,login,Final Project,,
+2025-12-18 11:25:00,ST029,reading,Module1: Basics,,6.0
+2025-12-18 11:26:00,ST019,quiz_attempt,Module1: Basics,77.0,213.0
+2025-12-18 11:47:00,ST035,login,Module3: Practical Applications,,
+2025-12-18 12:00:00,ST046,login,Final Project,,
+2025-12-18 12:20:00,ST046,login,Module1: Basics,,
+2025-12-18 12:28:00,ST040,login,Module2: Advanced Topics,,
+2025-12-18 13:02:00,ST015,logout,Module2: Advanced Topics,,
+2025-12-18 13:18:00,ST046,video_watch,Introduction,,55.0
+2025-12-18 13:19:00,ST040,quiz_attempt,Module4: Advanced Techniques,62.0,72.0
+2025-12-18 13:21:00,ST040,quiz_attempt,Module3: Practical Applications,63.0,86.0
+2025-12-18 13:36:00,ST018,video_watch,Introduction,,19.0
+2025-12-18 13:45:00,ST040,login,Module2: Advanced Topics,,
+2025-12-18 13:46:00,ST034,assignment_submit,Module3: Practical Applications,67.0,55.0
+2025-12-18 13:51:00,ST015,login,Introduction,,
+2025-12-18 14:16:00,ST040,video_watch,Introduction,,18.0
+2025-12-18 14:30:00,ST002,video_watch,Discussion Forum,,7.0
+2025-12-18 15:07:00,ST040,video_watch,Module1: Basics,,41.0
+2025-12-18 15:20:00,ST046,download,Module4: Advanced Techniques,,
+2025-12-18 15:36:00,ST040,quiz_attempt,Module1: Basics,86.0,76.0
+2025-12-18 15:55:00,ST027,login,Module4: Advanced Techniques,,
+2025-12-18 16:08:00,ST027,video_watch,Module1: Basics,,27.0
+2025-12-18 16:11:00,ST040,quiz_attempt,Module3: Practical Applications,58.0,59.0
+2025-12-18 16:11:00,ST015,forum_post,Module1: Basics,,6.0
+2025-12-18 16:17:00,ST046,quiz_attempt,Module1: Basics,100.0,156.0
+2025-12-18 16:17:00,ST005,video_watch,Module2: Advanced Topics,,30.0
+2025-12-18 16:20:00,ST011,reading,Final Project,,24.0
+2025-12-18 16:27:00,ST050,forum_post,Module3: Practical Applications,,8.0
+2025-12-18 16:49:00,ST023,download,Introduction,,
+2025-12-18 17:37:00,ST038,video_watch,Module1: Basics,,9.0
+2025-12-18 17:39:00,ST036,video_watch,Introduction,,14.0
+2025-12-18 17:44:00,ST001,quiz_attempt,Module2: Advanced Topics,100.0,18.0
+2025-12-18 17:52:00,ST038,quiz_attempt,Module2: Advanced Topics,100.0,42.0
+2025-12-18 18:01:00,ST001,login,Introduction,,
+2025-12-18 18:12:00,ST008,quiz_attempt,Module1: Basics,44.0,28.0
+2025-12-18 18:16:00,ST003,logout,Final Project,,
+2025-12-18 18:28:00,ST014,forum_post,Module3: Practical Applications,,6.0
+2025-12-18 18:37:00,ST014,video_watch,Introduction,,11.0
+2025-12-18 18:41:00,ST008,video_watch,Module2: Advanced Topics,,8.0
+2025-12-18 19:00:00,ST017,video_watch,Final Project,,8.0
+2025-12-18 19:04:00,ST014,quiz_attempt,Module3: Practical Applications,85.0,51.0
+2025-12-18 19:07:00,ST001,video_watch,Module2: Advanced Topics,,38.0
+2025-12-18 19:22:00,ST001,assignment_submit,Module3: Practical Applications,96.0,87.0
+2025-12-18 19:58:00,ST008,reading,Module3: Practical Applications,,7.0
+2025-12-18 20:05:00,ST041,reading,Module3: Practical Applications,,29.0
+2025-12-18 20:15:00,ST014,reading,Final Project,,7.0
+2025-12-18 20:16:00,ST014,forum_post,Discussion Forum,,15.0
+2025-12-18 20:22:00,ST044,logout,Module3: Practical Applications,,
+2025-12-18 20:44:00,ST014,video_watch,Module2: Advanced Topics,,28.0
+2025-12-18 20:55:00,ST014,forum_post,Module3: Practical Applications,,16.0
+2025-12-18 20:57:00,ST003,assignment_submit,Module1: Basics,40.0,43.0
+2025-12-18 20:59:00,ST031,video_watch,Module1: Basics,,32.0
+2025-12-18 21:09:00,ST014,assignment_submit,Module4: Advanced Techniques,84.0,94.0
+2025-12-18 21:19:00,ST031,video_watch,Module1: Basics,,5.0
+2025-12-18 21:20:00,ST038,video_watch,Module3: Practical Applications,,10.0
+2025-12-18 21:33:00,ST003,video_watch,Module2: Advanced Topics,,11.0
+2025-12-18 21:39:00,ST001,login,Final Project,,
+2025-12-18 21:55:00,ST003,forum_post,Introduction,,27.0
+2025-12-19 08:04:00,ST035,forum_post,Module1: Basics,,17.0
+2025-12-19 08:12:00,ST037,quiz_attempt,Module2: Advanced Topics,89.0,23.0
+2025-12-19 08:13:00,ST035,login,Discussion Forum,,
+2025-12-19 08:23:00,ST028,forum_post,Module2: Advanced Topics,,8.0
+2025-12-19 08:25:00,ST039,forum_post,Module4: Advanced Techniques,,18.0
+2025-12-19 08:29:00,ST010,quiz_attempt,Module3: Practical Applications,100.0,38.0
+2025-12-19 08:37:00,ST028,reading,Module3: Practical Applications,,7.0
+2025-12-19 08:42:00,ST029,reading,Module2: Advanced Topics,,15.0
+2025-12-19 08:47:00,ST039,quiz_attempt,Module1: Basics,76.0,110.0
+2025-12-19 08:58:00,ST010,video_watch,Module3: Practical Applications,,45.0
+2025-12-19 09:49:00,ST037,assignment_submit,Module1: Basics,91.0,29.0
+2025-12-19 09:53:00,ST035,video_watch,Module1: Basics,,30.0
+2025-12-19 10:08:00,ST047,forum_post,Module1: Basics,,16.0
+2025-12-19 10:10:00,ST006,forum_post,Discussion Forum,,7.0
+2025-12-19 10:34:00,ST037,forum_post,Final Project,,6.0
+2025-12-19 10:41:00,ST028,quiz_attempt,Final Project,96.0,39.0
+2025-12-19 10:47:00,ST006,logout,Module3: Practical Applications,,
+2025-12-19 10:53:00,ST035,logout,Module2: Advanced Topics,,
+2025-12-19 11:08:00,ST028,video_watch,Final Project,,34.0
+2025-12-19 11:17:00,ST020,video_watch,Module3: Practical Applications,,20.0
+2025-12-19 11:18:00,ST028,forum_post,Introduction,,11.0
+2025-12-19 11:35:00,ST020,logout,Discussion Forum,,
+2025-12-19 11:38:00,ST028,logout,Final Project,,
+2025-12-19 12:40:00,ST033,login,Discussion Forum,,
+2025-12-19 12:44:00,ST034,video_watch,Module1: Basics,,43.0
+2025-12-19 13:23:00,ST024,login,Introduction,,
+2025-12-19 13:26:00,ST040,quiz_attempt,Module1: Basics,54.0,54.0
+2025-12-19 13:37:00,ST005,quiz_attempt,Module1: Basics,52.0,32.0
+2025-12-19 13:43:00,ST015,reading,Module2: Advanced Topics,,16.0
+2025-12-19 14:17:00,ST015,video_watch,Module2: Advanced Topics,,6.0
+2025-12-19 14:32:00,ST046,video_watch,Discussion Forum,,28.0
+2025-12-19 14:36:00,ST004,video_watch,Module2: Advanced Topics,,35.0
+2025-12-19 14:43:00,ST009,forum_post,Discussion Forum,,20.0
+2025-12-19 14:47:00,ST016,video_watch,Introduction,,7.0
+2025-12-19 14:56:00,ST002,forum_post,Module2: Advanced Topics,,11.0
+2025-12-19 15:12:00,ST005,assignment_submit,Introduction,58.0,79.0
+2025-12-19 15:18:00,ST002,logout,Module4: Advanced Techniques,,
+2025-12-19 15:35:00,ST046,video_watch,Introduction,,78.0
+2025-12-19 15:42:00,ST034,assignment_submit,Module3: Practical Applications,57.0,46.0
+2025-12-19 15:43:00,ST046,forum_post,Module2: Advanced Topics,,22.0
+2025-12-19 15:46:00,ST002,quiz_attempt,Module3: Practical Applications,44.0,122.0
+2025-12-19 15:52:00,ST012,video_watch,Module1: Basics,,9.0
+2025-12-19 15:59:00,ST012,assignment_submit,Module2: Advanced Topics,80.0,58.0
+2025-12-19 16:09:00,ST016,logout,Introduction,,
+2025-12-19 16:12:00,ST049,quiz_attempt,Introduction,92.0,30.0
+2025-12-19 16:32:00,ST045,logout,Final Project,,
+2025-12-19 16:43:00,ST002,logout,Discussion Forum,,
+2025-12-19 16:54:00,ST015,video_watch,Final Project,,8.0
+2025-12-19 17:07:00,ST036,download,Module2: Advanced Topics,,
+2025-12-19 17:20:00,ST042,quiz_attempt,Module2: Advanced Topics,51.0,50.0
+2025-12-19 17:38:00,ST001,quiz_attempt,Module2: Advanced Topics,98.0,28.0
+2025-12-19 17:40:00,ST041,video_watch,Final Project,,16.0
+2025-12-19 18:02:00,ST036,reading,Module3: Practical Applications,,10.0
+2025-12-19 18:11:00,ST003,login,Module1: Basics,,
+2025-12-19 18:19:00,ST001,login,Introduction,,
+2025-12-19 19:17:00,ST038,logout,Final Project,,
+2025-12-19 19:41:00,ST021,login,Module2: Advanced Topics,,
+2025-12-19 19:44:00,ST001,login,Module2: Advanced Topics,,
+2025-12-19 20:00:00,ST017,forum_post,Module2: Advanced Topics,,5.0
+2025-12-19 20:09:00,ST043,forum_post,Module3: Practical Applications,,6.0
+2025-12-19 20:12:00,ST038,logout,Module1: Basics,,
+2025-12-19 20:42:00,ST041,video_watch,Introduction,,18.0
+2025-12-19 21:02:00,ST021,quiz_attempt,Module4: Advanced Techniques,64.0,19.0
+2025-12-19 21:12:00,ST042,video_watch,Module1: Basics,,59.0
+2025-12-19 21:19:00,ST041,login,Final Project,,
+2025-12-19 21:23:00,ST036,assignment_submit,Final Project,50.0,23.0
+2025-12-20 08:03:00,ST006,login,Discussion Forum,,
+2025-12-20 08:32:00,ST028,video_watch,Module1: Basics,,22.0
+2025-12-20 08:38:00,ST007,reading,Module4: Advanced Techniques,,44.0
+2025-12-20 08:42:00,ST026,assignment_submit,Module2: Advanced Topics,63.0,62.0
+2025-12-20 08:44:00,ST026,quiz_attempt,Module2: Advanced Topics,75.0,23.0
+2025-12-20 08:53:00,ST026,video_watch,Module1: Basics,,14.0
+2025-12-20 09:00:00,ST006,forum_post,Introduction,,5.0
+2025-12-20 09:36:00,ST028,login,Module4: Advanced Techniques,,
+2025-12-20 10:06:00,ST039,login,Module4: Advanced Techniques,,
+2025-12-20 10:43:00,ST006,login,Module4: Advanced Techniques,,
+2025-12-20 11:00:00,ST007,video_watch,Module4: Advanced Techniques,,47.0
+2025-12-20 11:05:00,ST006,assignment_submit,Module1: Basics,75.0,88.0
+2025-12-20 11:11:00,ST028,video_watch,Final Project,,11.0
+2025-12-20 11:11:00,ST026,reading,Module3: Practical Applications,,15.0
+2025-12-20 11:19:00,ST006,forum_post,Module2: Advanced Topics,,11.0
+2025-12-20 11:52:00,ST007,video_watch,Module3: Practical Applications,,12.0
+2025-12-20 12:08:00,ST015,login,Final Project,,
+2025-12-20 12:11:00,ST024,login,Introduction,,
+2025-12-20 13:02:00,ST032,login,Discussion Forum,,
+2025-12-20 13:05:00,ST049,forum_post,Module2: Advanced Topics,,5.0
+2025-12-20 13:38:00,ST024,assignment_submit,Module2: Advanced Topics,51.0,110.0
+2025-12-20 13:45:00,ST018,logout,Module2: Advanced Topics,,
+2025-12-20 13:50:00,ST049,quiz_attempt,Module2: Advanced Topics,100.0,74.0
+2025-12-20 13:56:00,ST009,logout,Module2: Advanced Topics,,
+2025-12-20 14:00:00,ST034,logout,Module1: Basics,,
+2025-12-20 14:03:00,ST033,forum_post,Module3: Practical Applications,,14.0
+2025-12-20 14:59:00,ST009,download,Module4: Advanced Techniques,,
+2025-12-20 15:00:00,ST045,login,Final Project,,
+2025-12-20 16:01:00,ST024,video_watch,Introduction,,12.0
+2025-12-20 16:07:00,ST050,quiz_attempt,Module4: Advanced Techniques,77.0,63.0
+2025-12-20 16:12:00,ST024,quiz_attempt,Module1: Basics,40.0,45.0
+2025-12-20 16:32:00,ST018,logout,Module3: Practical Applications,,
+2025-12-20 16:40:00,ST049,logout,Module2: Advanced Topics,,
+2025-12-20 16:41:00,ST016,reading,Module2: Advanced Topics,,27.0
+2025-12-20 16:43:00,ST024,quiz_attempt,Introduction,59.0,32.0
+2025-12-20 16:46:00,ST027,login,Module2: Advanced Topics,,
+2025-12-20 16:47:00,ST018,forum_post,Introduction,,10.0
+2025-12-20 17:08:00,ST043,video_watch,Module2: Advanced Topics,,18.0
+2025-12-20 17:36:00,ST022,logout,Module4: Advanced Techniques,,
+2025-12-20 18:19:00,ST044,reading,Module4: Advanced Techniques,,5.0
+2025-12-20 18:29:00,ST038,logout,Module1: Basics,,
+2025-12-20 18:29:00,ST042,forum_post,Module4: Advanced Techniques,,30.0
+2025-12-20 19:04:00,ST003,login,Module2: Advanced Topics,,
+2025-12-20 19:04:00,ST043,logout,Discussion Forum,,
+2025-12-20 20:26:00,ST038,assignment_submit,Module1: Basics,89.0,41.0
+2025-12-20 20:44:00,ST021,quiz_attempt,Module3: Practical Applications,84.0,31.0
+2025-12-20 21:16:00,ST003,login,Final Project,,
+2025-12-20 21:35:00,ST001,assignment_submit,Final Project,90.0,44.0
+2025-12-20 21:37:00,ST022,video_watch,Module4: Advanced Techniques,,13.0
+2025-12-20 21:38:00,ST008,assignment_submit,Module1: Basics,54.0,55.0
+2025-12-20 21:46:00,ST001,reading,Module2: Advanced Topics,,104.0
+2025-12-20 21:49:00,ST044,video_watch,Introduction,,10.0
+2025-12-20 21:51:00,ST038,forum_post,Final Project,,9.0
+2025-12-20 21:59:00,ST003,login,Final Project,,
+2025-12-21 08:02:00,ST047,video_watch,Module2: Advanced Topics,,28.0
+2025-12-21 08:07:00,ST030,logout,Introduction,,
+2025-12-21 08:09:00,ST028,video_watch,Module2: Advanced Topics,,10.0
+2025-12-21 08:36:00,ST020,logout,Introduction,,
+2025-12-21 08:39:00,ST030,video_watch,Module3: Practical Applications,,53.0
+2025-12-21 08:40:00,ST039,download,Module1: Basics,,
+2025-12-21 08:46:00,ST030,login,Module1: Basics,,
+2025-12-21 09:19:00,ST020,video_watch,Module1: Basics,,43.0
+2025-12-21 09:21:00,ST010,reading,Introduction,,34.0
+2025-12-21 09:25:00,ST019,video_watch,Introduction,,44.0
+2025-12-21 09:32:00,ST020,download,Module3: Practical Applications,,
+2025-12-21 10:13:00,ST006,video_watch,Module1: Basics,,33.0
+2025-12-21 10:17:00,ST047,video_watch,Module1: Basics,,23.0
+2025-12-21 10:33:00,ST010,video_watch,Introduction,,24.0
+2025-12-21 10:40:00,ST035,quiz_attempt,Module1: Basics,100.0,102.0
+2025-12-21 10:41:00,ST006,video_watch,Module1: Basics,,10.0
+2025-12-21 10:42:00,ST028,reading,Module4: Advanced Techniques,,27.0
+2025-12-21 10:57:00,ST019,download,Discussion Forum,,
+2025-12-21 11:09:00,ST047,download,Final Project,,
+2025-12-21 11:16:00,ST020,reading,Module3: Practical Applications,,40.0
+2025-12-21 11:32:00,ST025,reading,Module2: Advanced Topics,,5.0
+2025-12-21 12:10:00,ST040,quiz_attempt,Module4: Advanced Techniques,55.0,136.0
+2025-12-21 12:13:00,ST024,video_watch,Module3: Practical Applications,,5.0
+2025-12-21 12:24:00,ST024,quiz_attempt,Module3: Practical Applications,53.0,26.0
+2025-12-21 12:24:00,ST033,download,Module3: Practical Applications,,
+2025-12-21 12:27:00,ST040,video_watch,Module3: Practical Applications,,10.0
+2025-12-21 12:32:00,ST032,video_watch,Module2: Advanced Topics,,32.0
+2025-12-21 13:05:00,ST033,quiz_attempt,Module3: Practical Applications,40.0,56.0
+2025-12-21 13:07:00,ST011,video_watch,Module3: Practical Applications,,6.0
+2025-12-21 13:08:00,ST004,video_watch,Discussion Forum,,5.0
+2025-12-21 13:10:00,ST050,download,Introduction,,
+2025-12-21 13:18:00,ST024,assignment_submit,Final Project,40.0,44.0
+2025-12-21 13:22:00,ST033,quiz_attempt,Module4: Advanced Techniques,40.0,36.0
+2025-12-21 13:27:00,ST024,quiz_attempt,Module2: Advanced Topics,40.0,26.0
+2025-12-21 13:34:00,ST040,login,Module2: Advanced Topics,,
+2025-12-21 13:37:00,ST005,assignment_submit,Module3: Practical Applications,48.0,48.0
+2025-12-21 14:05:00,ST004,logout,Introduction,,
+2025-12-21 14:19:00,ST011,reading,Discussion Forum,,37.0
+2025-12-21 14:36:00,ST033,quiz_attempt,Module2: Advanced Topics,52.0,66.0
+2025-12-21 14:39:00,ST032,assignment_submit,Module2: Advanced Topics,61.0,65.0
+2025-12-21 14:52:00,ST040,video_watch,Module2: Advanced Topics,,43.0
+2025-12-21 15:00:00,ST002,login,Introduction,,
+2025-12-21 15:04:00,ST005,logout,Module3: Practical Applications,,
+2025-12-21 15:19:00,ST046,video_watch,Introduction,,28.0
+2025-12-21 15:22:00,ST016,quiz_attempt,Module4: Advanced Techniques,43.0,18.0
+2025-12-21 15:30:00,ST018,assignment_submit,Module3: Practical Applications,93.0,79.0
+2025-12-21 15:42:00,ST050,quiz_attempt,Module1: Basics,61.0,30.0
+2025-12-21 16:06:00,ST011,download,Final Project,,
+2025-12-21 16:09:00,ST011,login,Module2: Advanced Topics,,
+2025-12-21 16:18:00,ST033,login,Final Project,,
+2025-12-21 16:22:00,ST002,assignment_submit,Module1: Basics,43.0,61.0
+2025-12-21 16:28:00,ST018,video_watch,Module1: Basics,,12.0
+2025-12-21 16:49:00,ST050,video_watch,Final Project,,7.0
+2025-12-21 16:57:00,ST005,video_watch,Module3: Practical Applications,,107.0
+2025-12-21 17:13:00,ST036,login,Module2: Advanced Topics,,
+2025-12-21 17:55:00,ST038,reading,Introduction,,5.0
+2025-12-21 17:55:00,ST041,video_watch,Introduction,,51.0
+2025-12-21 18:06:00,ST043,forum_post,Final Project,,13.0
+2025-12-21 18:32:00,ST043,reading,Module1: Basics,,37.0
+2025-12-21 18:33:00,ST038,video_watch,Introduction,,22.0
+2025-12-21 18:37:00,ST038,quiz_attempt,Module2: Advanced Topics,79.0,26.0
+2025-12-21 18:40:00,ST003,download,Module1: Basics,,
+2025-12-21 18:42:00,ST038,logout,Final Project,,
+2025-12-21 18:53:00,ST044,video_watch,Module1: Basics,,33.0
+2025-12-21 18:59:00,ST001,quiz_attempt,Introduction,100.0,29.0
+2025-12-21 19:13:00,ST014,login,Introduction,,
+2025-12-21 19:37:00,ST003,logout,Final Project,,
+2025-12-21 19:48:00,ST003,assignment_submit,Module1: Basics,45.0,28.0
+2025-12-21 19:52:00,ST003,forum_post,Module1: Basics,,22.0
+2025-12-21 19:54:00,ST038,reading,Module1: Basics,,7.0
+2025-12-21 20:09:00,ST001,reading,Final Project,,17.0
+2025-12-21 20:12:00,ST001,quiz_attempt,Module1: Basics,100.0,111.0
+2025-12-21 20:22:00,ST038,video_watch,Final Project,,12.0
+2025-12-21 20:32:00,ST003,logout,Module1: Basics,,
+2025-12-21 20:52:00,ST001,video_watch,Module1: Basics,,17.0
+2025-12-21 21:05:00,ST001,reading,Module4: Advanced Techniques,,24.0
+2025-12-21 21:08:00,ST021,reading,Module1: Basics,,21.0
+2025-12-21 21:08:00,ST038,video_watch,Module2: Advanced Topics,,5.0
+2025-12-21 21:28:00,ST003,video_watch,Module1: Basics,,6.0
+2025-12-21 21:42:00,ST003,video_watch,Discussion Forum,,7.0
+2025-12-21 21:57:00,ST003,video_watch,Final Project,,5.0
+2025-12-21 21:58:00,ST044,download,Module4: Advanced Techniques,,
+2025-12-22 08:13:00,ST047,video_watch,Module1: Basics,,75.0
+2025-12-22 08:19:00,ST047,logout,Module3: Practical Applications,,
+2025-12-22 08:26:00,ST028,video_watch,Module3: Practical Applications,,15.0
+2025-12-22 08:42:00,ST006,login,Module2: Advanced Topics,,
+2025-12-22 09:01:00,ST026,assignment_submit,Module3: Practical Applications,47.0,40.0
+2025-12-22 11:23:00,ST047,assignment_submit,Module3: Practical Applications,50.0,84.0
+2025-12-22 11:35:00,ST006,login,Introduction,,
+2025-12-22 11:46:00,ST007,login,Module3: Practical Applications,,
+2025-12-22 11:59:00,ST035,quiz_attempt,Module4: Advanced Techniques,93.0,29.0
+2025-12-22 12:07:00,ST050,forum_post,Introduction,,9.0
+2025-12-22 12:12:00,ST034,download,Final Project,,
+2025-12-22 12:26:00,ST049,video_watch,Module1: Basics,,7.0
+2025-12-22 12:45:00,ST046,forum_post,Module2: Advanced Topics,,10.0
+2025-12-22 12:54:00,ST005,forum_post,Module1: Basics,,15.0
+2025-12-22 13:14:00,ST018,video_watch,Discussion Forum,,10.0
+2025-12-22 13:19:00,ST016,video_watch,Introduction,,27.0
+2025-12-22 13:23:00,ST049,video_watch,Module1: Basics,,11.0
+2025-12-22 13:24:00,ST050,login,Module3: Practical Applications,,
+2025-12-22 13:40:00,ST018,assignment_submit,Module2: Advanced Topics,100.0,20.0
+2025-12-22 13:41:00,ST018,video_watch,Module3: Practical Applications,,7.0
+2025-12-22 13:47:00,ST027,login,Module3: Practical Applications,,
+2025-12-22 13:48:00,ST011,forum_post,Introduction,,23.0
+2025-12-22 14:26:00,ST018,forum_post,Module3: Practical Applications,,16.0
+2025-12-22 14:29:00,ST002,login,Final Project,,
+2025-12-22 14:56:00,ST040,video_watch,Introduction,,39.0
+2025-12-22 14:57:00,ST011,assignment_submit,Module3: Practical Applications,59.0,49.0
+2025-12-22 15:16:00,ST024,login,Module4: Advanced Techniques,,
+2025-12-22 15:21:00,ST050,login,Module2: Advanced Topics,,
+2025-12-22 15:27:00,ST032,reading,Module2: Advanced Topics,,12.0
+2025-12-22 15:28:00,ST015,video_watch,Introduction,,15.0
+2025-12-22 15:28:00,ST024,video_watch,Module3: Practical Applications,,47.0
+2025-12-22 15:30:00,ST023,video_watch,Discussion Forum,,8.0
+2025-12-22 15:35:00,ST034,video_watch,Final Project,,18.0
+2025-12-22 15:50:00,ST049,logout,Discussion Forum,,
+2025-12-22 16:01:00,ST032,logout,Module2: Advanced Topics,,
+2025-12-22 16:02:00,ST015,login,Module3: Practical Applications,,
+2025-12-22 16:02:00,ST046,quiz_attempt,Module1: Basics,100.0,142.0
+2025-12-22 16:03:00,ST024,video_watch,Module3: Practical Applications,,21.0
+2025-12-22 16:28:00,ST015,assignment_submit,Module2: Advanced Topics,57.0,43.0
+2025-12-22 16:30:00,ST046,reading,Discussion Forum,,27.0
+2025-12-22 16:34:00,ST011,login,Introduction,,
+2025-12-22 16:50:00,ST011,video_watch,Introduction,,6.0
+2025-12-22 16:54:00,ST024,video_watch,Module3: Practical Applications,,5.0
+2025-12-22 16:58:00,ST015,logout,Module1: Basics,,
+2025-12-22 16:59:00,ST027,forum_post,Discussion Forum,,15.0
+2025-12-22 17:45:00,ST042,login,Module1: Basics,,
+2025-12-22 17:54:00,ST008,assignment_submit,Module2: Advanced Topics,61.0,17.0
+2025-12-22 18:03:00,ST003,video_watch,Module4: Advanced Techniques,,6.0
+2025-12-22 18:09:00,ST017,logout,Module2: Advanced Topics,,
+2025-12-22 18:12:00,ST017,download,Discussion Forum,,
+2025-12-22 18:13:00,ST008,video_watch,Module1: Basics,,12.0
+2025-12-22 18:13:00,ST003,download,Discussion Forum,,
+2025-12-22 18:40:00,ST044,quiz_attempt,Module2: Advanced Topics,44.0,24.0
+2025-12-22 18:53:00,ST003,video_watch,Module3: Practical Applications,,5.0
+2025-12-22 19:17:00,ST017,logout,Module1: Basics,,
+2025-12-22 19:25:00,ST036,video_watch,Module2: Advanced Topics,,8.0
+2025-12-22 19:27:00,ST041,assignment_submit,Introduction,40.0,32.0
+2025-12-22 20:05:00,ST017,quiz_attempt,Module2: Advanced Topics,83.0,35.0
+2025-12-22 20:12:00,ST008,reading,Module4: Advanced Techniques,,15.0
+2025-12-22 20:24:00,ST043,video_watch,Introduction,,6.0
+2025-12-22 20:29:00,ST036,quiz_attempt,Module2: Advanced Topics,68.0,18.0
+2025-12-22 20:58:00,ST003,login,Module4: Advanced Techniques,,
+2025-12-22 20:59:00,ST036,assignment_submit,Module2: Advanced Topics,47.0,28.0
+2025-12-22 21:34:00,ST041,assignment_submit,Module1: Basics,58.0,44.0
+2025-12-23 08:08:00,ST020,quiz_attempt,Module2: Advanced Topics,82.0,98.0
+2025-12-23 08:24:00,ST047,logout,Module2: Advanced Topics,,
+2025-12-23 08:28:00,ST020,quiz_attempt,Module3: Practical Applications,87.0,16.0
+2025-12-23 08:36:00,ST006,assignment_submit,Module2: Advanced Topics,59.0,158.0
+2025-12-23 08:44:00,ST039,forum_post,Module1: Basics,,17.0
+2025-12-23 08:54:00,ST028,login,Final Project,,
+2025-12-23 08:55:00,ST030,video_watch,Discussion Forum,,19.0
+2025-12-23 09:15:00,ST037,logout,Introduction,,
+2025-12-23 09:19:00,ST006,login,Final Project,,
+2025-12-23 10:00:00,ST035,video_watch,Module2: Advanced Topics,,10.0
+2025-12-23 10:34:00,ST020,quiz_attempt,Introduction,95.0,137.0
+2025-12-23 11:14:00,ST029,forum_post,Module3: Practical Applications,,19.0
+2025-12-23 11:41:00,ST006,forum_post,Module4: Advanced Techniques,,14.0
+2025-12-23 11:47:00,ST047,quiz_attempt,Module3: Practical Applications,42.0,46.0
+2025-12-23 11:51:00,ST037,download,Module1: Basics,,
+2025-12-23 11:51:00,ST026,forum_post,Module1: Basics,,16.0
+2025-12-23 11:57:00,ST006,download,Introduction,,
+2025-12-23 12:20:00,ST049,quiz_attempt,Module1: Basics,91.0,26.0
+2025-12-23 13:34:00,ST016,video_watch,Module3: Practical Applications,,32.0
+2025-12-23 13:41:00,ST023,forum_post,Module2: Advanced Topics,,10.0
+2025-12-23 15:32:00,ST027,assignment_submit,Module4: Advanced Techniques,82.0,92.0
+2025-12-23 15:34:00,ST050,video_watch,Module4: Advanced Techniques,,20.0
+2025-12-23 15:48:00,ST018,video_watch,Module3: Practical Applications,,10.0
+2025-12-23 15:52:00,ST004,video_watch,Module3: Practical Applications,,5.0
+2025-12-23 17:06:00,ST036,logout,Module4: Advanced Techniques,,
+2025-12-23 17:07:00,ST014,login,Module1: Basics,,
+2025-12-23 17:30:00,ST014,video_watch,Module3: Practical Applications,,14.0
+2025-12-23 17:37:00,ST042,video_watch,Module2: Advanced Topics,,13.0
+2025-12-23 18:38:00,ST044,forum_post,Module1: Basics,,5.0
+2025-12-23 18:53:00,ST022,logout,Final Project,,
+2025-12-23 19:17:00,ST041,logout,Module4: Advanced Techniques,,
+2025-12-23 19:21:00,ST041,login,Introduction,,
+2025-12-23 19:27:00,ST021,assignment_submit,Module2: Advanced Topics,93.0,15.0
+2025-12-23 19:32:00,ST003,video_watch,Module2: Advanced Topics,,34.0
+2025-12-23 19:33:00,ST041,quiz_attempt,Module4: Advanced Techniques,40.0,55.0
+2025-12-23 19:38:00,ST014,download,Module2: Advanced Topics,,
+2025-12-23 20:20:00,ST043,reading,Module2: Advanced Topics,,15.0
+2025-12-23 20:35:00,ST036,login,Module2: Advanced Topics,,
+2025-12-23 20:50:00,ST043,video_watch,Module2: Advanced Topics,,38.0
+2025-12-23 21:15:00,ST041,login,Module1: Basics,,
+2025-12-23 21:46:00,ST036,reading,Module2: Advanced Topics,,21.0
+2025-12-23 21:54:00,ST017,video_watch,Discussion Forum,,8.0
+2025-12-23 21:58:00,ST014,forum_post,Final Project,,13.0
+2025-12-24 08:02:00,ST037,video_watch,Final Project,,45.0
+2025-12-24 08:06:00,ST028,assignment_submit,Module1: Basics,100.0,55.0
+2025-12-24 08:16:00,ST013,assignment_submit,Module1: Basics,100.0,112.0
+2025-12-24 08:16:00,ST006,download,Module1: Basics,,
+2025-12-24 08:21:00,ST013,video_watch,Module2: Advanced Topics,,14.0
+2025-12-24 08:46:00,ST035,quiz_attempt,Module1: Basics,100.0,15.0
+2025-12-24 08:48:00,ST030,video_watch,Module4: Advanced Techniques,,22.0
+2025-12-24 08:48:00,ST026,forum_post,Module1: Basics,,15.0
+2025-12-24 08:49:00,ST029,login,Module4: Advanced Techniques,,
+2025-12-24 08:52:00,ST006,logout,Module1: Basics,,
+2025-12-24 09:17:00,ST028,forum_post,Module1: Basics,,29.0
+2025-12-24 09:31:00,ST030,logout,Module2: Advanced Topics,,
+2025-12-24 09:45:00,ST013,logout,Introduction,,
+2025-12-24 09:46:00,ST026,login,Module1: Basics,,
+2025-12-24 09:48:00,ST026,video_watch,Module3: Practical Applications,,14.0
+2025-12-24 10:16:00,ST028,reading,Discussion Forum,,9.0
+2025-12-24 10:17:00,ST007,login,Module3: Practical Applications,,
+2025-12-24 10:37:00,ST035,quiz_attempt,Module3: Practical Applications,95.0,33.0
+2025-12-24 10:48:00,ST007,login,Introduction,,
+2025-12-24 11:07:00,ST035,login,Module1: Basics,,
+2025-12-24 11:11:00,ST029,assignment_submit,Module2: Advanced Topics,100.0,27.0
+2025-12-24 11:28:00,ST037,video_watch,Module3: Practical Applications,,23.0
+2025-12-24 11:34:00,ST029,video_watch,Module3: Practical Applications,,7.0
+2025-12-24 11:36:00,ST037,logout,Module4: Advanced Techniques,,
+2025-12-24 11:56:00,ST028,forum_post,Module4: Advanced Techniques,,26.0
+2025-12-24 12:11:00,ST027,login,Module1: Basics,,
+2025-12-24 12:13:00,ST024,video_watch,Module2: Advanced Topics,,43.0
+2025-12-24 12:26:00,ST024,quiz_attempt,Module1: Basics,53.0,26.0
+2025-12-24 12:31:00,ST027,quiz_attempt,Module4: Advanced Techniques,75.0,150.0
+2025-12-24 12:39:00,ST002,forum_post,Introduction,,20.0
+2025-12-24 12:52:00,ST005,forum_post,Module4: Advanced Techniques,,17.0
+2025-12-24 12:55:00,ST027,quiz_attempt,Module1: Basics,100.0,33.0
+2025-12-24 13:11:00,ST015,download,Module4: Advanced Techniques,,
+2025-12-24 13:27:00,ST049,login,Module1: Basics,,
+2025-12-24 13:40:00,ST015,reading,Module2: Advanced Topics,,17.0
+2025-12-24 13:42:00,ST015,quiz_attempt,Module2: Advanced Topics,61.0,39.0
+2025-12-24 13:43:00,ST033,video_watch,Module2: Advanced Topics,,44.0
+2025-12-24 13:46:00,ST049,forum_post,Module2: Advanced Topics,,15.0
+2025-12-24 14:01:00,ST049,video_watch,Module1: Basics,,22.0
+2025-12-24 14:07:00,ST032,video_watch,Module1: Basics,,8.0
+2025-12-24 14:40:00,ST002,forum_post,Module4: Advanced Techniques,,22.0
+2025-12-24 14:47:00,ST024,reading,Introduction,,34.0
+2025-12-24 14:49:00,ST004,video_watch,Module2: Advanced Topics,,7.0
+2025-12-24 14:56:00,ST027,assignment_submit,Module2: Advanced Topics,94.0,73.0
+2025-12-24 15:07:00,ST032,video_watch,Module2: Advanced Topics,,16.0
+2025-12-24 15:08:00,ST049,login,Module2: Advanced Topics,,
+2025-12-24 15:10:00,ST032,logout,Module4: Advanced Techniques,,
+2025-12-24 15:20:00,ST049,assignment_submit,Module1: Basics,83.0,16.0
+2025-12-24 15:24:00,ST002,reading,Module2: Advanced Topics,,38.0
+2025-12-24 15:30:00,ST049,logout,Module3: Practical Applications,,
+2025-12-24 15:54:00,ST040,logout,Module1: Basics,,
+2025-12-24 16:04:00,ST002,logout,Module3: Practical Applications,,
+2025-12-24 16:19:00,ST005,reading,Module2: Advanced Topics,,41.0
+2025-12-24 16:19:00,ST005,quiz_attempt,Introduction,65.0,71.0
+2025-12-24 16:47:00,ST049,video_watch,Introduction,,37.0
+2025-12-24 16:53:00,ST040,reading,Module2: Advanced Topics,,33.0
+2025-12-24 17:01:00,ST014,quiz_attempt,Module3: Practical Applications,81.0,55.0
+2025-12-24 17:04:00,ST044,video_watch,Module2: Advanced Topics,,29.0
+2025-12-24 17:14:00,ST008,login,Module1: Basics,,
+2025-12-24 17:19:00,ST014,quiz_attempt,Module4: Advanced Techniques,77.0,163.0
+2025-12-24 17:38:00,ST014,reading,Module2: Advanced Topics,,31.0
+2025-12-24 17:53:00,ST001,forum_post,Discussion Forum,,6.0
+2025-12-24 17:54:00,ST043,assignment_submit,Module2: Advanced Topics,40.0,128.0
+2025-12-24 18:07:00,ST008,login,Module1: Basics,,
+2025-12-24 18:47:00,ST014,video_watch,Module1: Basics,,11.0
+2025-12-24 18:53:00,ST044,quiz_attempt,Final Project,58.0,83.0
+2025-12-24 19:04:00,ST014,quiz_attempt,Module3: Practical Applications,85.0,63.0
+2025-12-24 19:25:00,ST014,video_watch,Discussion Forum,,19.0
+2025-12-24 19:58:00,ST031,download,Module1: Basics,,
+2025-12-24 20:21:00,ST003,login,Final Project,,
+2025-12-24 20:51:00,ST014,assignment_submit,Module3: Practical Applications,81.0,47.0
+2025-12-24 20:55:00,ST003,video_watch,Discussion Forum,,15.0
+2025-12-24 21:10:00,ST003,logout,Introduction,,
+2025-12-24 21:25:00,ST008,forum_post,Module3: Practical Applications,,27.0
+2025-12-24 21:25:00,ST001,video_watch,Discussion Forum,,41.0
+2025-12-24 21:40:00,ST003,logout,Module4: Advanced Techniques,,
+2025-12-24 21:42:00,ST014,logout,Introduction,,

@@ -1,0 +1,137 @@
+name: Scheduled Learning Path Analysis
+
+on:
+  schedule:
+    # Запуск каждый день в 8:00 UTC (креативное использование CI/CD)
+    - cron: '0 8 * * *'
+  workflow_dispatch:  # Ручной запуск с параметрами
+    inputs:
+      generate_sample:
+        description: 'Generate sample data'
+        required: true
+        default: 'true'
+        type: choice
+        options:
+        - 'true'
+        - 'false'
+      analysis_type:
+        description: 'Type of analysis'
+        required: true
+        default: 'full'
+        type: choice
+        options:
+        - 'quick'
+        - 'full'
+        - 'correlation_only'
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    
+    steps:
+    - name: Checkout repository
+      uses: actions/checkout@v3
+    
+    - name: Set up Python
+      uses: actions/setup-python@v4
+      with:
+        python-version: '3.10'
+    
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    
+    - name: Generate sample data (if needed)
+      if: ${{ github.event.inputs.generate_sample == 'true' || github.event_name == 'schedule' }}
+      run: |
+        python scripts/generate_sample_data.py \
+          --students 100 \
+          --days 30 \
+          --output data/daily_logs_$(date +%Y%m%d).csv
+        echo "Generated sample data with timestamp"
+    
+    - name: Run learning path analysis
+      run: |
+        echo "Running ${{ github.event.inputs.analysis_type || 'full' }} analysis..."
+        
+        # Находим последний файл с логами
+        LATEST_LOG=$(ls -t data/*.csv | head -1)
+        echo "Analyzing file: $LATEST_LOG"
+        
+        # Запускаем анализ
+        python scripts/run_analysis.py \
+          --input "$LATEST_LOG" \
+          --output reports/ \
+          --type "${{ github.event.inputs.analysis_type || 'full' }}"
+        
+        echo "Analysis completed successfully!"
+    
+    - name: Generate analysis report
+      run: |
+        echo "# Daily Learning Path Analysis Report" > analysis_report.md
+        echo "## Date: $(date)" >> analysis_report.md
+        echo "## Generated: $(date -u)" >> analysis_report.md
+        echo "## Analysis Type: ${{ github.event.inputs.analysis_type || 'full' }}" >> analysis_report.md
+        echo "" >> analysis_report.md
+        echo "### Summary" >> analysis_report.md
+        echo "- Analysis completed successfully" >> analysis_report.md
+        echo "- Generated visualizations and recommendations" >> analysis_report.md
+        echo "- Data processed: data/daily_logs_$(date +%Y%m%d).csv" >> analysis_report.md
+        echo "" >> analysis_report.md
+        echo "### Files Generated:" >> analysis_report.md
+        find reports/ -type f -name "*.png" -o -name "*.html" | while read file; do
+          echo "- $(basename "$file")" >> analysis_report.md
+        done
+    
+    - name: Upload analysis artifacts
+      uses: actions/upload-artifact@v3
+      with:
+        name: learning-analysis-$(date +%Y%m%d)
+        path: |
+          reports/*.png
+          reports/*.html
+          analysis_report.md
+        retention-days: 30
+    
+    - name: Commit and push results
+      if: github.ref == 'refs/heads/main'
+      run: |
+        # Настраиваем git
+        git config --local user.email "action@github.com"
+        git config --local user.name "GitHub Action"
+        
+        # Добавляем отчеты
+        git add reports/*.png reports/*.html
+        git add analysis_report.md
+        
+        # Коммитим изменения
+        git commit -m "📊 Automated learning analysis report $(date +%Y-%m-%d)" || echo "No changes to commit"
+        
+        # Пушим изменения
+        git push || echo "No changes to push"
+    
+    - name: Create summary comment
+      if: always()
+      uses: actions/github-script@v6
+      with:
+        script: |
+          const fs = require('fs');
+          let reportContent = '## 🎯 Daily Learning Path Analysis Complete\n\n';
+          
+          try {
+            const report = fs.readFileSync('analysis_report.md', 'utf8');
+            reportContent += report;
+          } catch (e) {
+            reportContent += 'Analysis completed. Check artifacts for details.\n';
+          }
+          
+          reportContent += '\n\n### 📊 Artifacts\n';
+          reportContent += 'Download the full report from the artifacts section.';
+          
+          github.rest.issues.createComment({
+            issue_number: context.issue.number,
+            owner: context.repo.owner,
+            repo: context.repo.repo,
+            body: reportContent
+          });
