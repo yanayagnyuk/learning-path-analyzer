@@ -21,3 +21,5 @@ Learning Path Analyzer - это система анализа пути обуч�
 ```bash
 git clone https://github.com/ваш-username/learning-path-analyzer.git
 cd learning-path-analyzer
+```
+
